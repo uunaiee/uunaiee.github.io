@@ -13,7 +13,7 @@ interface HomePageProps {
 
 export default function HomePage({ onNavigate }: HomePageProps) {
   const mobileContent = (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col justify-between px-[16px] pb-[28px] pt-[18px] relative bottom-[0px] top-[-10px]">
+    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col justify-center gap-[28px] px-[20px] pb-[32px] pt-[24px]">
       {/* Hero: Andrew Landay modular pixel title + blinking vertical About indicator */}
       <button
         type="button"
@@ -23,19 +23,19 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         data-node-id="715:1644"
       >
         <div
-          className="animate-figma-blink pointer-events-none absolute font-['Doto:Bold'] text-[16px] font-bold leading-[15px] text-[#3a2b1c]"
-          style={{ fontVariationSettings: '"ROND" 0', bottom: "64px", left: "-10px", right: "386px", top: "27px" }}
+          className="animate-figma-blink pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 font-['Doto:Bold'] text-[16px] font-bold leading-[15px] text-[#3a2b1c]"
+          style={{ fontVariationSettings: '"ROND" 0' }}
           aria-hidden="true"
         >
-          <p className="relative bottom-[0px] top-[100px] mb-0">{'>'}</p>
-          <p className="relative bottom-[0px] top-[100px] mb-0">A</p>
-          <p className="relative bottom-[0px] top-[100px] mb-0">b</p>
-          <p className="relative bottom-[0px] top-[100px] mb-0">o</p>
-          <p className="relative bottom-[0px] top-[100px] mb-0">u</p>
-          <p className="relative bottom-[0px] top-[100px] mb-0">t</p>
-          <p className="relative bottom-[0px] top-[100px]">{'>'}</p>
+          <p className="mb-0">{'>'}</p>
+          <p className="mb-0">A</p>
+          <p className="mb-0">b</p>
+          <p className="mb-0">o</p>
+          <p className="mb-0">u</p>
+          <p className="mb-0">t</p>
+          <p className="mb-0">{'>'}</p>
         </div>
-        <div className="relative bottom-[0px] top-[100px] aspect-[932/459] w-full overflow-hidden">
+        <div className="relative ml-[14px] aspect-[932/459] w-[calc(100%-14px)] overflow-hidden">
           <img
             alt="Andrew Landay modular pixel title"
             className="pointer-events-none absolute left-[-0.01%] top-0 h-[112.42%] w-[100.03%] max-w-none"
@@ -44,16 +44,16 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </button>
 
-      {/* 2x2 Category Grid optimized for iPhone 13 mini (375x812) */}
-      <nav aria-label="Portfolio sections" className="mt-[22px] grid grid-cols-2 gap-x-[16px] gap-y-[22px]">
+      {/* 2x2 Category Grid */}
+      <nav aria-label="Portfolio sections" className="grid grid-cols-2 gap-x-[16px] gap-y-[24px]">
         <button
           type="button"
           onClick={() => onNavigate('printmaking')}
-          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center relative bottom-[0px] top-[-10px]"
+          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center"
         >
           <span
             className="mb-[8px] flex min-h-[42px] items-end justify-center font-['Doto:Bold'] text-[16px] font-bold leading-[1.15] text-black"
-            style={{ fontVariationSettings: '"ROND" 0', position: "relative", bottom: "0px", top: "-10px" }}
+            style={{ fontVariationSettings: '"ROND" 0' }}
           >
             Printmaking +<br />
             Illustration
@@ -70,11 +70,11 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         <button
           type="button"
           onClick={() => onNavigate('textile')}
-          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center relative bottom-[0px] top-[-10px]"
+          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center"
         >
           <span
             className="mb-[8px] flex min-h-[42px] items-end justify-center font-['Doto:Bold'] text-[16px] font-bold leading-[1.15] text-black"
-            style={{ fontVariationSettings: '"ROND" 0', position: "relative", bottom: "0px", top: "-10px" }}
+            style={{ fontVariationSettings: '"ROND" 0' }}
           >
             Textile
             <br />
@@ -92,11 +92,11 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         <button
           type="button"
           onClick={() => onNavigate('animation')}
-          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center relative bottom-[0px] top-[-10px]"
+          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center"
         >
           <span
             className="mb-[8px] flex min-h-[42px] items-end justify-center font-['Doto:Bold'] text-[16px] font-bold leading-[1.15] text-black"
-            style={{ fontVariationSettings: '"ROND" 0', position: "relative", bottom: "0px", top: "-10px" }}
+            style={{ fontVariationSettings: '"ROND" 0' }}
           >
             Animation +<br />
             Sound
@@ -113,11 +113,11 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         <button
           type="button"
           onClick={() => onNavigate('design')}
-          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center relative bottom-[0px] top-[-10px]"
+          className="flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 text-center"
         >
           <span
             className="mb-[8px] flex min-h-[42px] items-end justify-center font-['Doto:Bold'] text-[16px] font-bold leading-[1.15] text-black"
-            style={{ fontVariationSettings: '"ROND" 0', position: "relative", bottom: "0px", top: "-10px" }}
+            style={{ fontVariationSettings: '"ROND" 0' }}
           >
             Design
           </span>
