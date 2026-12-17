@@ -454,7 +454,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
             data-node-id="82:215"
           >
             <p className="absolute left-0 top-0 w-[111px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
-              handspun/knitted cashmere
+              handspun/<br />knitted cashmere
             </p>
           </div>
         )}
