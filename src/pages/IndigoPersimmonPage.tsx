@@ -56,7 +56,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
               Sukumo is a traditional Japanese form of indigo made from composted leaves. It is typically used in vats relying on microbial fermentation for dyeing.
             </p>
             <p>
-              I started a 1 liter sukumo vat in July 2026 as a proof of concept for larger future vats
+              I started a 1 liter sukumo vat in July 2026 as a proof of concept for larger future vats.
             </p>
           </div>
 
