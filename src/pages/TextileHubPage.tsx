@@ -257,7 +257,7 @@ export default function TextileHubPage({ onNavigate }: TextileHubPageProps) {
       </p>
 
       <p
-        className="pointer-events-none absolute left-[605.6px] top-[313.4px] h-[61px] w-[336px] [word-break:break-word] font-['Doto:SemiBold'] text-[20px] font-semibold leading-[normal] text-black"
+        className="pointer-events-none absolute left-[605.6px] top-[305px] h-[61px] w-[336px] [word-break:break-word] font-['Doto:SemiBold'] text-[20px] font-semibold leading-[normal] text-black"
         data-node-id="22:83"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -287,7 +287,7 @@ export default function TextileHubPage({ onNavigate }: TextileHubPageProps) {
       </p>
 
       <div
-        className="pointer-events-none absolute left-[789.4px] top-[171.6px] h-[131.1px] w-[97.7px]"
+        className="pointer-events-none absolute left-[789.4px] top-[165px] h-[131.1px] w-[97.7px]"
         data-node-id="247:470"
         data-name="IMG_7473 1"
       >
