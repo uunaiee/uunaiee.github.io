@@ -28,14 +28,14 @@ const RESEARCH_FINDINGS = [
     left: 100,
     top: 1440,
     delayMs: 300,
-    text: 'This process is driven by iron in the mud reacting with the tannins which often causes a darkening of the original tannin color.',
+    text: 'This process is driven by iron in the mud reacting with the tannins, which often causes a darkening of the original tannin color.',
   },
   {
     id: '214:405',
     left: 550,
     top: 1440,
     delayMs: 700,
-    text: 'Microbes reduce (break down) iron in the soil which naturally occurs in various forms. This is what allows the mud to react with the sharinbai tannins.',
+    text: 'Microbes reduce (break down) iron in the soil, which naturally occurs in various forms. This is what allows the mud to react with the sharinbai tannins.',
   },
   {
     id: '214:409',
@@ -49,21 +49,21 @@ const RESEARCH_FINDINGS = [
     left: 100,
     top: 1659,
     delayMs: 1500,
-    text: 'Due to the mineralogy and biology of the island, dorozome is a uniquely location-based practice',
+    text: 'Due to the mineralogy and biology of the island, dorozome is a uniquely location-based practice.',
   },
   {
     id: '214:413',
     left: 550,
     top: 1659,
     delayMs: 1900,
-    text: 'The mud used for dyeing exceptionally fine and smooth. This allows the fibers to easily absorb iron from the soil without damage.',
+    text: 'The mud used for dyeing is exceptionally fine and smooth. This allows the fibers to easily absorb iron from the soil without damage.',
   },
   {
     id: '214:415',
     left: 1001,
     top: 1659,
     delayMs: 2300,
-    text: 'The mud is made up of various minerals including smectite clays, kaolin, quartz, feldspar, vermiculite, iron oxides, mica, chlorite clays, and illite clays',
+    text: 'The mud is made up of various minerals including smectite clays, kaolin, quartz, feldspar, vermiculite, iron oxides, mica, chlorite clays, and illite clays.',
   },
 ];
 
@@ -173,7 +173,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         </p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">
-          {`Sharinbai dyed fabric is then rubbed into the Ōshima mud, which causes a reaction turning the fibers a rich brown to black color. `}
+          {`Sharinbai dyed fabric is then rubbed into the Ōshima mud, which causes a reaction, turning the fibers a rich brown to black color. `}
         </p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="text-[20px] leading-[normal]">
@@ -335,7 +335,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
             >
               ferrihydrite
             </a>
-            , an iron oxide also found naturally which provides steady food and iron for the microbes in the mud
+            , an iron oxide also found naturally that provides steady food and iron for the microbes in the mud
           </li>
         </ol>
       </div>
@@ -476,7 +476,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">
-          The dorota/muddy fields used in Ōshima rice paddies with stagnant freshwater.
+          The dorota/muddy fields used in Ōshima are rice paddies with stagnant freshwater.
         </p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">
@@ -500,11 +500,11 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         <p className="mb-0 text-[20px] leading-[1.5]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[1.5]">&#8203;</p>
         <p className="mb-0 font-['Helvetica:Regular'] text-[20px] leading-[1.5]">
-          Ferrihydrite is a form of rust which occurs naturally but rapidly crystallizes over time into more structured forms of rust.
+          Ferrihydrite is a form of rust that occurs naturally but rapidly crystallizes over time into more structured forms of rust.
         </p>
         <p className="mb-0 text-[20px] leading-[1.5]">&#8203;</p>
         <p className="mb-0 font-['Helvetica:Regular'] text-[20px] leading-[1.5]">
-          There are multiple forms of ferrihydrite but the must easily digestible (for microbes) is 2-line ferrihydrite, which is also the most unstable form of the mineral.
+          There are multiple forms of ferrihydrite but the most easily digestible (for microbes) is 2-line ferrihydrite, which is also the most unstable form of the mineral.
         </p>
         <p className="mb-0 text-[20px] leading-[1.5]">&#8203;</p>
         <p className="mb-0 font-['Helvetica:Regular'] text-[20px] leading-[1.5]">
@@ -622,7 +622,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         data-node-id="455:182"
       >
         <p className="mb-0 leading-[normal]">
-          {`The control mud showed the darkest color, possibly from the higher ferrihydrite to clay ratio. The bucket also substantially dyed the cotton though to a lesser degree than the smaller mud sample. `}
+          {`The control mud showed the darkest color, possibly from the higher ferrihydrite to clay ratio. The bucket also substantially dyed the cotton, though to a lesser degree than the smaller mud sample. `}
         </p>
         <p className="mb-0 leading-[normal]">&#8203;</p>
         <p className="mb-0 leading-[normal]">&#8203;</p>
@@ -954,7 +954,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
               The process involves soaking fabric (typically silk yarn) in sharinbai tannin extract derived from the sharinbai (車輪梅) plant.
             </p>
             <p>
-              Sharinbai dyed fabric is then rubbed into the Ōshima mud, which causes a reaction turning the fibers a rich brown to black color.
+              Sharinbai dyed fabric is then rubbed into the Ōshima mud, which causes a reaction, turning the fibers a rich brown to black color.
             </p>
             <p>
               This process is then repeated numerous times until the intended depth of color is reached.
@@ -1035,7 +1035,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
               >
                 ferrihydrite
               </a>
-              , an iron oxide also found naturally which provides steady food and iron for the microbes in the mud
+              , an iron oxide also found naturally that provides steady food and iron for the microbes in the mud
             </li>
           </ol>
         </div>
@@ -1079,7 +1079,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
           <div className="mt-[26px] space-y-[10px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <p className="font-['Helvetica:Bold']">Step 2: Finding a Microbial Sample</p>
             <p>
-              The dorota/muddy fields used in Ōshima rice paddies with stagnant freshwater.
+              The dorota/muddy fields used in Ōshima are rice paddies with stagnant freshwater.
             </p>
             <p>
               Many of the wetlands easily accessible to me had chemical contamination issues, so I determined that locating an organic rice farm would be a better option.
@@ -1125,10 +1125,10 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
           <div className="mt-[26px] space-y-[10px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <p className="font-['Helvetica:Bold']">Step 3: Synthesizing Ferrihydrite</p>
             <p>
-              Ferrihydrite is a form of rust which occurs naturally but rapidly crystallizes over time into more structured forms of rust.
+              Ferrihydrite is a form of rust that occurs naturally but rapidly crystallizes over time into more structured forms of rust.
             </p>
             <p>
-              There are multiple forms of ferrihydrite but the must easily digestible (for microbes) is 2-line ferrihydrite, which is also the most unstable form of the mineral.
+              There are multiple forms of ferrihydrite but the most easily digestible (for microbes) is 2-line ferrihydrite, which is also the most unstable form of the mineral.
             </p>
             <p>
               Because of this, I would have to use the ferrihydrite very quickly after synthesizing it.
@@ -1227,7 +1227,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
 
           <div className="mt-[22px] space-y-[18px] text-center font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <p>
-              The control mud showed the darkest color, possibly from the higher ferrihydrite to clay ratio. The bucket also substantially dyed the cotton though to a lesser degree than the smaller mud sample.
+              The control mud showed the darkest color, possibly from the higher ferrihydrite to clay ratio. The bucket also substantially dyed the cotton, though to a lesser degree than the smaller mud sample.
             </p>
             <p>
               {'For my next test, I dyed a handwoven sample of '}
