@@ -53,7 +53,7 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
 
           <div className="mt-[14px] space-y-[12px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <p>
-              Since October 2024, I’ve been spinning yarn with intention of weaving it in the future.
+              Since October 2024, I’ve been spinning yarn with the end goal of weaving it in the future.
             </p>
             <p>
               As of October 2026, I’ve begun weaving test samples at the Kala Art Institute in Berkeley, CA
