@@ -135,14 +135,14 @@ export default function HomePage({ onNavigate }: HomePageProps) {
 
   return (
     <ArtboardShell
-      height={660}
+      height={710}
       nodeId="630:126"
       name="START/HOME PAGE"
       onNavigate={onNavigate}
       mobileContent={mobileContent}
     >
       <div
-        className="absolute left-[431.7px] top-[23.4px] h-[335.3px] w-[680.8px]"
+        className="absolute left-[409.6px] top-[25px] h-[358.1px] w-[727.2px]"
         data-node-id="630:127"
         data-name="261208_212254_103754 1"
       >
@@ -156,7 +156,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <div
-        className="absolute left-[248.3px] top-[468.2px] h-[182.6px] w-[188.4px]"
+        className="absolute left-[248.3px] top-[514.2px] h-[182.6px] w-[188.4px]"
         data-node-id="630:128"
         data-name="image 3"
       >
@@ -168,7 +168,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <div
-        className="absolute left-[1078.1px] top-[468.2px] size-[182.6px]"
+        className="absolute left-[1078.1px] top-[514.2px] size-[182.6px]"
         data-node-id="630:129"
         data-name="image 5"
       >
@@ -180,7 +180,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <div
-        className="absolute left-[896.6px] top-[376.5px] h-[76px] w-[219px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[0] text-black"
+        className="absolute left-[896.6px] top-[422.5px] h-[76px] w-[219px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[0] text-black"
         data-node-id="630:131"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -189,7 +189,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <div
-        className="absolute left-[611.4px] top-[376.5px] h-[76px] w-[416px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[0] text-black"
+        className="absolute left-[611.4px] top-[422.5px] h-[76px] w-[416px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[0] text-black"
         data-node-id="630:132"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -198,7 +198,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <p
-        className="absolute left-[1169.4px] top-[409.9px] h-[76px] w-[416px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[normal] text-black"
+        className="absolute left-[1169.4px] top-[455.9px] h-[76px] w-[416px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[normal] text-black"
         data-node-id="630:133"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -206,7 +206,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </p>
 
       <div
-        className="absolute left-[791.8px] top-[468.2px] h-[182.6px] w-[200.1px]"
+        className="absolute left-[791.8px] top-[514.2px] h-[182.6px] w-[200.1px]"
         data-node-id="630:134"
         data-name="image 6"
       >
@@ -218,7 +218,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <p
-        className="absolute left-[344.8px] top-[376.5px] h-[76px] w-[416px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[normal] text-black"
+        className="absolute left-[344.8px] top-[422.5px] h-[76px] w-[416px] -translate-x-1/2 [word-break:break-word] text-center font-['Doto:Bold'] text-[32px] font-bold leading-[normal] text-black"
         data-node-id="613:79"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -226,7 +226,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </p>
 
       <div
-        className="animate-figma-blink pointer-events-none absolute left-[416.2px] top-[55.7px] h-[119px] w-[98px]"
+        className="animate-figma-blink pointer-events-none absolute left-[396.3px] top-[63.5px] h-[119px] w-[98px]"
         data-node-id="653:220"
         data-name="Textile Development_"
       >
@@ -247,7 +247,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
       </div>
 
       <div
-        className="absolute left-[523px] top-[468.2px] size-[182.6px]"
+        className="absolute left-[523px] top-[514.2px] size-[182.6px]"
         data-node-id="653:223"
         data-name="E9A41CB0-47FB-4172-A857-C1816C3CB497_1_201_a 1"
       >
@@ -263,35 +263,35 @@ export default function HomePage({ onNavigate }: HomePageProps) {
         type="button"
         onClick={() => onNavigate('textile')}
         aria-label="Textile Development"
-        className="absolute left-[512.1px] top-[376.5px] block h-[274.3px] w-[193.5px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[512.1px] top-[422.5px] block h-[274.3px] w-[193.5px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="660:240"
       />
       <button
         type="button"
         onClick={() => onNavigate('printmaking')}
         aria-label="Printmaking + Illustration"
-        className="absolute left-[246.2px] top-[376.5px] block h-[274.3px] w-[193.5px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[246.2px] top-[422.5px] block h-[274.3px] w-[193.5px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="660:250"
       />
       <button
         type="button"
         onClick={() => onNavigate('animation')}
         aria-label="Animation + Sound"
-        className="absolute left-[791.8px] top-[376.5px] block h-[274.3px] w-[200.1px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[791.8px] top-[422.5px] block h-[274.3px] w-[200.1px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="688:292"
       />
       <button
         type="button"
         onClick={() => onNavigate('design')}
         aria-label="Design"
-        className="absolute left-[1069.4px] top-[376.5px] block h-[274.3px] w-[200.1px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[1069.4px] top-[422.5px] block h-[274.3px] w-[200.1px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="755:1684"
       />
       <button
         type="button"
         onClick={() => onNavigate('about')}
         aria-label="About Andrew Landay"
-        className="absolute left-[416.2px] top-[33.6px] block h-[303.9px] w-[678.8px] cursor-pointer border-0 bg-[#d9d9d900] p-0"
+        className="absolute left-[396.3px] top-[35.9px] block h-[324.6px] w-[721.8px] cursor-pointer border-0 bg-[#d9d9d900] p-0"
         data-node-id="715:1644"
       />
     </ArtboardShell>
