@@ -109,7 +109,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
 
   return (
     <ArtboardShell
-      height={982}
+      height={750}
       nodeId="753:1655"
       name='MacBook Pro 14" - 7'
       onNavigate={onNavigate}
@@ -118,7 +118,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
     >
       {/* Blinking cursor behind Design */}
       <div
-        className="animate-figma-blink pointer-events-none absolute left-[536px] top-[688px] h-[190px] w-[796px]"
+        className="animate-figma-blink pointer-events-none absolute left-[514.6px] top-[605.4px] h-[190px] w-[796px]"
         data-node-id="753:1656"
         data-name="Textile Development_"
       >
@@ -133,7 +133,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </div>
 
       <p
-        className="absolute left-[536px] top-[688px] h-[190px] w-[796px] [word-break:break-word] font-['Doto:SemiBold'] text-[96px] font-semibold leading-[96px] text-black"
+        className="absolute left-[514.6px] top-[605.4px] h-[190px] w-[796px] [word-break:break-word] font-['Doto:SemiBold'] text-[96px] font-semibold leading-[96px] text-black"
         data-node-id="753:1666"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -145,7 +145,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
         type="button"
         onClick={() => onNavigate('modules')}
         aria-label="Modules"
-        className="absolute left-[54px] top-[357px] block h-[279px] w-[391px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[138.2px] top-[314.2px] block h-[245.5px] w-[344.1px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="753:1677"
         data-name="261211_173221_11426 1"
       >
@@ -159,11 +159,11 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </button>
 
       {/* Right blob: Misc. Work */}
-      <button
+   <button
         type="button"
         onClick={() => onNavigate('misc')}
         aria-label="Miscellaneous Work"
-        className="absolute left-[988px] top-[230px] block h-[406px] w-[471px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[932px] top-[180.6px] block h-[401.1px] w-[465.3px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="753:1678"
         data-name="261211_173312_14463 1"
       >
@@ -181,7 +181,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
         type="button"
         onClick={() => onNavigate('nacre')}
         aria-label="Nacre"
-        className="absolute left-[536px] top-[74px] block size-[391px] cursor-pointer border-0 bg-transparent p-0"
+        className="absolute left-[562.4px] top-[65.1px] block size-[344.1px] cursor-pointer border-0 bg-transparent p-0"
         data-node-id="753:1679"
         data-name="261211_173354_16946 1"
       >
@@ -193,7 +193,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </button>
 
       <p
-        className="pointer-events-none absolute left-[138px] top-[506px] h-[65px] w-[224px] [word-break:break-word] font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
+        className="pointer-events-none absolute left-[198.7px] top-[441.4px] h-[65px] w-[224px] [word-break:break-word] font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
         data-node-id="753:1680"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -201,7 +201,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </p>
 
       <p
-        className="pointer-events-none absolute left-[662px] top-[311px] h-[65px] w-[224px] [word-break:break-word] font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
+        className="pointer-events-none absolute left-[659.8px] top-[277.6px] h-[65px] w-[224px] [word-break:break-word] font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
         data-node-id="755:1681"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -209,7 +209,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </p>
 
       <p
-        className="pointer-events-none absolute left-[1112px] top-[489px] h-[98px] w-[347px] [word-break:break-word] font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
+        className="pointer-events-none absolute left-[1013.4px] top-[435px] h-[98px] w-[347px] [word-break:break-word] text-center font-['Doto:SemiBold'] text-[48px] font-semibold leading-[normal] text-black"
         data-node-id="755:1683"
         style={{ fontVariationSettings: '"ROND" 0' }}
       >
@@ -217,11 +217,11 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </p>
 
       <div
-        className="pointer-events-none absolute left-[1185px] top-[321px] flex h-[170px] w-[127px] items-center justify-center"
+        className="pointer-events-none absolute left-[1134.9px] top-[271px] flex h-[156.4px] w-[116.8px] items-center justify-center"
         data-node-id="758:1688"
       >
         <div className="flex-none rotate-180 -scale-y-100">
-          <div className="relative h-[170px] w-[127px]" data-name="image 16">
+          <div className="relative h-[156.4px] w-[116.8px]" data-name="image 16">
             <img
               alt=""
               className="absolute inset-0 size-full max-w-none object-cover"
@@ -232,7 +232,7 @@ export default function DesignHubPage({ onNavigate }: DesignHubPageProps) {
       </div>
 
       <div
-        className="pointer-events-none absolute left-[645px] top-[145px] h-[166px] w-[166px]"
+        className="pointer-events-none absolute left-[658.3px] top-[127.6px] h-[146.1px] w-[146.1px]"
         data-node-id="838:1965"
         data-name="TBD NACRE COVER"
       >
