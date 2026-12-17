@@ -630,7 +630,7 @@ function DorozomeContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
         className="absolute left-[757px] top-[5330px] h-[113px] w-[700px] -translate-x-1/2 [word-break:break-word] text-center font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black"
         data-node-id="455:180"
       >
-        After the color of the mud visibly changed I did my first test. I dyed two pieces of tannin-soaked cotton in both the bucket and smaller bottle to compare them.
+        After the color of the mud visibly changed, I did my first test. I dyed two pieces of tannin-soaked cotton in both the bucket and smaller bottle to compare them.
       </p>
 
       <div
@@ -1236,7 +1236,7 @@ function DorozomeMobileContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
           </div>
 
           <p className="mt-[28px] text-center font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
-            After the color of the mud visibly changed I did my first test. I dyed two pieces of tannin-soaked cotton in both the bucket and smaller bottle to compare them.
+            After the color of the mud visibly changed, I did my first test. I dyed two pieces of tannin-soaked cotton in both the bucket and smaller bottle to compare them.
           </p>
 
           <button
