@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import ArtboardShell, { ASSET_PREFIX } from '../components/ArtboardShell';
+import { ImageLightbox } from '../components/ImageLightbox';
 import type { NavigateFn } from '../types';
 
 const imgImg73922 = `${ASSET_PREFIX}/f8a0b159a83689df.webp`;
