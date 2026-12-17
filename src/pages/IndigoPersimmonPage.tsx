@@ -171,7 +171,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
 
           <div className="mt-[16px] space-y-[12px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-[#703d1b]">
             <p>
-              Persimmon dyeing (감물 염색) is a traditional technique practiced in Korea, China and Japan. The tannins inside the persimmons changes the physicals aspects of the fabric, making it stiffer and stronger. As the tannins oxidize in the sun, the color also shifts from a light orange to a dark brown.
+              Persimmon dyeing (감물 염색) is a traditional technique practiced in Korea, China and Japan. The tannins inside the persimmons changes the physical aspects of the fabric, making it stiffer and stronger. As the tannins oxidize in the sun, the color also shifts from a light orange to a dark brown.
             </p>
             <p>
               I began exploring the art of persimmon dyeing in July 2025. I first encountered it while I was living in Korea at the time, bringing my research back to California. Since then, I have been using this technique regularly.
@@ -540,7 +540,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
         className="absolute left-[481px] top-[1649px] w-[549px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-[#703d1b]"
         data-node-id="41:159"
       >
-        Persimmon dyeing (감물 염색) is a traditional technique practiced in Korea, China and Japan. The tannins inside the persimmons changes the physicals aspects of the fabric, making it stiffer and stronger. As the tannins oxidize in the sun, the color also shifts from a light orange to a dark brown.
+        Persimmon dyeing (감물 염색) is a traditional technique practiced in Korea, China and Japan. The tannins inside the persimmons changes the physical aspects of the fabric, making it stiffer and stronger. As the tannins oxidize in the sun, the color also shifts from a light orange to a dark brown.
       </p>
 
       <div
