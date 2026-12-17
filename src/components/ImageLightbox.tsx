@@ -1,8 +1,9 @@
-import { useEffect } from "react";
+import { useEffect } from 'react';
 
 interface LightboxImage {
   src: string;
   alt: string;
+  rotate?: number;
 }
 
 interface ImageLightboxProps {
@@ -14,18 +15,20 @@ export function ImageLightbox({ image, onClose }: ImageLightboxProps) {
   useEffect(() => {
     if (!image) return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === 'Escape') onClose();
     };
     const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", handleKeyDown);
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', handleKeyDown);
     return () => {
       document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
+      window.removeEventListener('keydown', handleKeyDown);
     };
   }, [image, onClose]);
 
   if (!image) return null;
+
+  const isSideways = image.rotate ? Math.abs(image.rotate % 180) === 90 : false;
 
   return (
     <div
@@ -49,7 +52,10 @@ export function ImageLightbox({ image, onClose }: ImageLightboxProps) {
         src={image.src}
         alt={image.alt}
         onClick={(e) => e.stopPropagation()}
-        className="max-h-[90dvh] max-w-[92vw] object-contain shadow-2xl"
+        style={image.rotate ? { transform: `rotate(${image.rotate}deg)` } : undefined}
+        className={`object-contain shadow-2xl ${
+          isSideways ? 'max-h-[92vw] max-w-[90dvh]' : 'max-h-[90dvh] max-w-[92vw]'
+        }`}
       />
     </div>
   );
