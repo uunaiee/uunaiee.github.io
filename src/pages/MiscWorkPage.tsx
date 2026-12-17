@@ -14,6 +14,8 @@ const imgZine1 = `${ASSET_PREFIX}/b1629312c6e2b45d.png`;
 const imgZine3 = `${ASSET_PREFIX}/f4dd81e3aef7eec3.png`;
 const imgWeatherPoem = `${ASSET_PREFIX}/6b333857803b8a89.png`;
 const imgTbdScarf = `${ASSET_PREFIX}/scarf.png`;
+const imgTrousers = `${ASSET_PREFIX}/pantsfront.png`;
+const imgTrousers2 = `${ASSET_PREFIX}/pants2.png`;
 
 interface MiscWorkPageProps {
   onNavigate: NavigateFn;
@@ -140,6 +142,48 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
             </p>
           </div>
         </article>
+
+        {/* ===== PANTS START (MOBILE) ===== */}
+        <article className="mt-[42px]">
+     <div className="flex h-[280px] items-center justify-center gap-[12px]">
+            <button
+              type="button"
+              onClick={() => openImage(imgTrousers2, 'Untitled Trousers back')}
+              className="h-full cursor-zoom-in border-0 bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+              aria-label="Expand Untitled Trousers back"
+            >
+              <img
+                alt="Untitled Trousers back"
+                className="h-full w-auto object-contain"
+                src={imgTrousers2}
+              />
+            </button>
+            <button
+              type="button"
+              onClick={() => openImage(imgTrousers, 'Untitled Trousers front')}
+              className="h-full cursor-zoom-in border-0 bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+              aria-label="Expand Untitled Trousers front"
+            >
+              <img
+                alt="Untitled Trousers front"
+                className="h-full w-auto object-contain"
+                src={imgTrousers}
+              />
+            </button>
+          </div>
+          <div className="mt-[14px] text-center">
+            <h3
+              className="font-['Doto:SemiBold'] text-[26px] font-semibold leading-[1.15] text-black"
+              style={{ fontVariationSettings: '"ROND" 0' }}
+            >
+              Untitled Trousers <br />(2024)
+            </h3>
+            <p className="mt-[8px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
+              Main: 100% Japanese wool gabardine<br />Secondary: 100% cotton denim
+            </p>
+          </div>
+        </article>
+        {/* ===== PANTS END (MOBILE) ===== */}
       </section>
 
       {/* Multimedia */}
@@ -206,7 +250,7 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
   return (
     <>
       <ArtboardShell
-        height={7683}
+        height={8882}
         nodeId="777:1748"
         name='MacBook Pro 14" - 9'
         onNavigate={onNavigate}
@@ -356,9 +400,49 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
           </p>
         </div>
 
+        {/* ===== PANTS START (DESKTOP) ===== */}
+        <div className="absolute left-1/2 top-[5570px] flex h-[723px] -translate-x-1/2 items-center justify-center gap-[96px]">
+          <button
+            type="button"
+            onClick={() => openImage(imgTrousers2, 'Untitled Trousers back')}
+            className="h-full shrink-0 cursor-zoom-in border-0 bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+            aria-label="Expand Untitled Trousers back"
+          >
+            <img
+              alt="Untitled Trousers back"
+              className="h-full w-auto object-contain"
+              src={imgTrousers2}
+            />
+          </button>
+          <button
+            type="button"
+            onClick={() => openImage(imgTrousers, 'Untitled Trousers front')}
+            className="h-full shrink-0 cursor-zoom-in border-0 bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+            aria-label="Expand Untitled Trousers front"
+          >
+            <img
+              alt="Untitled Trousers front"
+              className="h-full w-auto object-contain"
+              src={imgTrousers}
+            />
+          </button>
+        </div>
+
+        <div
+          className="absolute left-[755.5px] top-[6398px] h-[136px] w-[823px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:SemiBold'] text-[0px] font-semibold leading-[0] text-black"
+          style={{ fontVariationSettings: '"ROND" 0' }}
+        >
+          <p className="mb-0 text-[48px] leading-[normal]">Untitled Trousers (2024)</p>
+          <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
+          <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
+            Main: 100% Japanese wool gabardine<br />Secondary: 100% cotton denim
+          </p>
+        </div>
+        {/* ===== PANTS END (DESKTOP) ===== */}
+
         {/* Multimedia */}
         <ul
-          className="absolute left-[356.5px] top-[5647px] block h-[146px] w-[713px] -translate-x-1/2 list-none [word-break:break-word] text-center font-['Doto:SemiBold'] text-[48px] font-semibold leading-[0] text-black"
+          className="absolute left-[356.5px] top-[6846px] block h-[146px] w-[713px] -translate-x-1/2 list-none [word-break:break-word] text-center font-['Doto:SemiBold'] text-[48px] font-semibold leading-[0] text-black"
           data-node-id="818:1850"
           style={{ fontVariationSettings: '"ROND" 0' }}
         >
@@ -375,14 +459,14 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
         <button
           type="button"
           onClick={() => openImage(imgWeatherPoem, 'Weather Poem')}
-          className="absolute left-[363px] top-[5793px] h-[624px] w-[732px] cursor-zoom-in border-0 bg-transparent p-0"
+          className="absolute left-[363px] top-[6992px] h-[624px] w-[732px] cursor-zoom-in border-0 bg-transparent p-0"
           data-node-id="818:1844"
         >
           <img alt="Weather Poem" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={imgWeatherPoem} />
         </button>
 
         <div
-          className="absolute left-[728.5px] top-[6462px] h-[67px] w-[577px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:SemiBold'] text-[0px] font-semibold leading-[0] text-black"
+          className="absolute left-[728.5px] top-[7661px] h-[67px] w-[577px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:SemiBold'] text-[0px] font-semibold leading-[0] text-black"
           data-node-id="818:1845"
           style={{ fontVariationSettings: '"ROND" 0' }}
         >
@@ -393,20 +477,20 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
           </p>
         </div>
 
-        <div className="absolute left-[31px] top-[6814px] h-[534px] w-[400px]" data-node-id="818:1842">
+        <div className="absolute left-[31px] top-[8013px] h-[534px] w-[400px]" data-node-id="818:1842">
           <img alt="Photocopy zine 1" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={imgZine1} />
         </div>
 
-        <div className="absolute left-[525px] top-[6791px] h-[587px] w-[440px]" data-node-id="818:1841">
+        <div className="absolute left-[525px] top-[7990px] h-[587px] w-[440px]" data-node-id="818:1841">
           <img alt="Photocopy zine 2" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={imgZine2} />
         </div>
 
-        <div className="absolute left-[1081px] top-[6755px] h-[575px] w-[431px]" data-node-id="818:1843">
+        <div className="absolute left-[1081px] top-[7954px] h-[575px] w-[431px]" data-node-id="818:1843">
           <img alt="Photocopy zine 3" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={imgZine3} />
         </div>
 
         <div
-          className="absolute left-[756px] top-[7423px] h-[172px] w-[702px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:SemiBold'] text-[0px] font-semibold leading-[0] text-black"
+          className="absolute left-[756px] top-[8622px] h-[172px] w-[702px] -translate-x-1/2 whitespace-pre-wrap [word-break:break-word] text-center font-['Doto:SemiBold'] text-[0px] font-semibold leading-[0] text-black"
           data-node-id="818:1840"
           style={{ fontVariationSettings: '"ROND" 0' }}
         >
