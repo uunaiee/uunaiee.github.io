@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import ArtboardShell, { ASSET_PREFIX, useArtboard } from '../components/ArtboardShell';
+import { ImageLightbox } from '../components/ImageLightbox';
 import type { NavigateFn } from '../types';
 
 const imgImg73172 = `${ASSET_PREFIX}/10011569f5a1cec6.webp`;
@@ -71,7 +72,11 @@ interface DorozomePageProps {
   onNavigate: NavigateFn;
 }
 
-function DorozomeContent({ onNavigate }: DorozomePageProps) {
+interface DorozomeViewProps extends DorozomePageProps {
+  onOpenImage: (src: string, alt: string) => void;
+}
+
+function DorozomeContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
   const { scrollToArtboardY } = useArtboard();
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [findingsRevealed, setFindingsRevealed] = useState(false);
@@ -103,6 +108,17 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
     onBlur: () => setHoveredId((prev) => (prev === id ? null : prev)),
     onClick: () => setHoveredId((prev) => (prev === id ? null : id)),
     tabIndex: 0,
+  });
+
+  const bindHoverAndExpand = (id: string, src: string, alt: string) => ({
+    onMouseEnter: () => setHoveredId(id),
+    onMouseLeave: () => setHoveredId((prev) => (prev === id ? null : prev)),
+    onFocus: () => setHoveredId(id),
+    onBlur: () => setHoveredId((prev) => (prev === id ? null : prev)),
+    onClick: () => onOpenImage(src, alt),
+    tabIndex: 0,
+    role: 'button' as const,
+    'aria-label': `Expand ${alt}`,
   });
 
   return (
@@ -673,22 +689,30 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       <p className="absolute left-[520px] top-[4421px] h-[14px] w-[107px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black" data-node-id="329:659">
         10/11
       </p>
-      <p className="absolute left-[675px] top-[6128px] h-[69px] w-[163px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black" data-node-id="329:662">
-        (Hover for details)
+      <p
+        className="absolute left-[756px] top-[6128px] w-[420px] -translate-x-1/2 [word-break:break-word] text-center font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black"
+        data-node-id="329:662"
+      >
+        (Hover for details and click to expand)
       </p>
 
-      <div className="absolute left-[512px] top-[5447px] h-[290px] w-[489px]" data-node-id="334:666">
+      <button
+        type="button"
+        onClick={() => onOpenImage(imgImg73931, 'Cotton test swatches comparing bucket and control bottle')}
+        className="absolute left-[512px] top-[5447px] h-[290px] w-[489px] cursor-zoom-in border-0 bg-transparent p-0"
+        data-node-id="334:666"
+      >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Cotton test swatches comparing bucket and control bottle" className="absolute left-0 top-0 h-[126.65%] w-full max-w-none" src={imgImg73931} />
         </div>
-      </div>
+      </button>
 
-      {/* Shifu dyeing progression 1–6 with exact hover overlays at (0, 352) */}
+      {/* Shifu dyeing progression 1–6 with hover captions + click to expand */}
       {/* 1. */}
       <div
-        className="absolute left-[304px] top-[6217px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[304px] top-[6217px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:669"
-        {...bindHover('336:669')}
+        {...bindHoverAndExpand('336:669', imgImg73872, 'Step 1: Undyed shifu fabric')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 1: Undyed shifu fabric" className="absolute left-0 top-0 size-full max-w-none" src={imgImg73872} />
@@ -704,9 +728,9 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       {/* 2. */}
       <div
-        className="absolute left-[680px] top-[6217px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[680px] top-[6217px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:670"
-        {...bindHover('336:670')}
+        {...bindHoverAndExpand('336:670', imgImg72052, 'Step 2: Initial tannin soak')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 2: Initial tannin soak" className="absolute left-[-22.16%] top-[-0.12%] h-full w-[126.98%] max-w-none" src={imgImg72052} />
@@ -722,9 +746,9 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       {/* 3. */}
       <div
-        className="absolute left-[1056px] top-[6217px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[1056px] top-[6217px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:674"
-        {...bindHover('336:674')}
+        {...bindHoverAndExpand('336:674', imgImg74672, 'Step 3: First dorozome vat soak')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 3: First dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74672} />
@@ -740,9 +764,9 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       {/* 4. */}
       <div
-        className="absolute left-[304px] top-[6684px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[304px] top-[6684px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:672"
-        {...bindHover('336:672')}
+        {...bindHoverAndExpand('336:672', imgImg74732, 'Step 4: Color became more brown after drying')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 4: Color became more brown after drying" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74732} />
@@ -758,9 +782,9 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       {/* 5. */}
       <div
-        className="absolute left-[680px] top-[6684px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[680px] top-[6684px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:671"
-        {...bindHover('336:671')}
+        {...bindHoverAndExpand('336:671', imgImg74842, 'Step 5: Second dorozome vat soak')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 5: Second dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74842} />
@@ -776,9 +800,9 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       {/* 6. */}
       <div
-        className="absolute left-[1056px] top-[6684px] h-[352px] w-[264px] cursor-default outline-none"
+        className="absolute left-[1056px] top-[6684px] h-[352px] w-[264px] cursor-zoom-in outline-none"
         data-node-id="336:673"
-        {...bindHover('336:673')}
+        {...bindHoverAndExpand('336:673', imgImg75132, 'Step 6: Final color after the second soak')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Step 6: Final color after the second soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg75132} />
@@ -884,7 +908,7 @@ const SHIFU_STEPS = [
   },
 ];
 
-function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
+function DorozomeMobileContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
   const { scrollToElementId } = useArtboard();
 
   return (
@@ -1215,7 +1239,11 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             After the color of the mud visibly changed I did my first test. I dyed two pieces of tannin-soaked cotton in both the bucket and smaller bottle to compare them.
           </p>
 
-          <div className="relative mt-[14px] aspect-[489/290] w-full overflow-hidden">
+          <button
+            type="button"
+            onClick={() => onOpenImage(imgImg73931, 'Cotton test swatches comparing bucket and control bottle')}
+            className="relative mt-[14px] block aspect-[489/290] w-full cursor-zoom-in overflow-hidden border-0 bg-transparent p-0"
+          >
             <img
               loading="lazy"
               decoding="async"
@@ -1223,7 +1251,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
               className="pointer-events-none absolute left-0 top-0 h-[126.65%] w-full max-w-none"
               src={imgImg73931}
             />
-          </div>
+          </button>
 
           <div className="mt-[22px] space-y-[18px] text-center font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <p>
@@ -1242,14 +1270,22 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             </p>
           </div>
 
+          <p className="mt-[20px] text-center font-['Helvetica:Regular'] text-[14px] text-black">
+            (Tap to expand)
+          </p>
+
           {/* 2x3 Shifu Dyeing Progression */}
-          <div className="mt-[20px] grid grid-cols-2 gap-x-[12px] gap-y-[18px]">
+          <div className="mt-[10px] grid grid-cols-2 gap-x-[12px] gap-y-[18px]">
             {SHIFU_STEPS.map((step) => (
               <div key={step.id}>
                 <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">
                   {step.num}
                 </span>
-                <div className="relative aspect-[264/352] w-full overflow-hidden">
+                <button
+                  type="button"
+                  onClick={() => onOpenImage(step.img, `Step ${step.num} ${step.caption}`)}
+                  className="relative block aspect-[264/352] w-full cursor-zoom-in overflow-hidden border-0 bg-transparent p-0"
+                >
                   <img
                     loading="lazy"
                     decoding="async"
@@ -1257,7 +1293,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
                     className={`pointer-events-none ${step.imgClass}`}
                     src={step.img}
                   />
-                </div>
+                </button>
                 <p className="mt-[6px] font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
                   {step.caption}
                 </p>
@@ -1275,30 +1311,40 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
 }
 
 export default function DorozomePage({ onNavigate }: DorozomePageProps) {
+  const [selectedImage, setSelectedImage] = useState<{ src: string; alt: string } | null>(null);
+  const openImage = (src: string, alt: string) => setSelectedImage({ src, alt });
+
   return (
-    <ArtboardShell
-      height={7344}
-      nodeId="210:356"
-      name="dorozome"
-      onNavigate={onNavigate}
-      nav={{
-        showHome: true,
-        backTarget: {
-          route: 'textile',
-          icon: 'fabric',
-          label: 'Back to Textile Development',
-        },
-        showTop: true,
-        topLeft: 1465,
-        topWidth: 47,
-        topHeight: 26,
-        topCentered: true,
-        fixed: true,
-      }}
-      mobileNavTransparent
-      mobileContent={<DorozomeMobileContent onNavigate={onNavigate} />}
-    >
-      <DorozomeContent onNavigate={onNavigate} />
-    </ArtboardShell>
+    <>
+      <ArtboardShell
+        height={7344}
+        nodeId="210:356"
+        name="dorozome"
+        onNavigate={onNavigate}
+        nav={{
+          showHome: true,
+          backTarget: {
+            route: 'textile',
+            icon: 'fabric',
+            label: 'Back to Textile Development',
+          },
+          showTop: true,
+          topLeft: 1465,
+          topWidth: 47,
+          topHeight: 26,
+          topCentered: true,
+          fixed: true,
+        }}
+        mobileNavTransparent
+        mobileContent={<DorozomeMobileContent onNavigate={onNavigate} onOpenImage={openImage} />}
+      >
+        <DorozomeContent onNavigate={onNavigate} onOpenImage={openImage} />
+      </ArtboardShell>
+
+      <ImageLightbox
+        image={selectedImage}
+        onClose={() => setSelectedImage(null)}
+      />
+    </>
   );
 }
