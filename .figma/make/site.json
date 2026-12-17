@@ -1,0 +1,15 @@
+{
+  "title": "andrew landay",
+  "description": "andrew landay's art/design portfolio",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
