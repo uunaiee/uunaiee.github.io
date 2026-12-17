@@ -654,7 +654,7 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
             </div>
           </button>
           <div
-            className="pointer-events-none absolute left-[17px] top-[17px] h-[350px] w-[262px] overflow-clip transition-opacity duration-500 ease-out"
+            className="pointer-events-none absolute left-[17px] top-[150px] h-[350px] w-[262px] overflow-clip transition-opacity duration-500 ease-out"
             style={{ opacity: hoveredId === '172:248' ? 1 : 0 }}
             data-node-id="172:259"
           >
