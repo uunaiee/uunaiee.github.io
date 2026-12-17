@@ -23,6 +23,9 @@ const imgImg75132 = `${ASSET_PREFIX}/a5df1b1327dd9d83.webp`;
 const imgImg74672 = `${ASSET_PREFIX}/81971fc22a92b76d.webp`;
 const imgRectangle10 = `${ASSET_PREFIX}/79591bd0a3876e69.webp`;
 
+// ADDED CAPTION: edit the text between the quotes (shows on desktop and mobile)
+const SWATCH_CAPTION = 'Bottle sample \u00A0 bucket sample \u00A0 tannin-only sample';
+
 const RESEARCH_FINDINGS = [
   {
     id: '214:403',
@@ -705,6 +708,10 @@ function DorozomeContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img loading="lazy" decoding="async" alt="Cotton test swatches comparing bucket and control bottle" className="absolute left-0 top-0 h-[126.65%] w-full max-w-none" src={imgImg73931} />
         </div>
+        {/* ADDED CAPTION overlay (desktop): text is SWATCH_CAPTION at the top of this file */}
+        <span className="pointer-events-none absolute inset-x-0 bottom-0 px-[12px] pb-[175px] pt-[36px] text-center font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black">
+          {SWATCH_CAPTION}
+        </span>
       </button>
 
       {/* Shifu dyeing progression 1–6 with hover captions + click to expand */}
@@ -1251,6 +1258,10 @@ function DorozomeMobileContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
               className="pointer-events-none absolute left-0 top-0 h-[126.65%] w-full max-w-none"
               src={imgImg73931}
             />
+            {/* ADDED CAPTION overlay (mobile): text is SWATCH_CAPTION at the top of this file */}
+            <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-[12px] pb-[10px] pt-[36px] text-center font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-black">
+              {SWATCH_CAPTION}
+            </span>
           </button>
 
           <div className="mt-[22px] space-y-[18px] text-center font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
