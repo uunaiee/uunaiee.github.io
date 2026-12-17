@@ -422,7 +422,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
             data-node-id="82:209"
           >
             <p className="absolute left-[56px] top-[140px] w-[111px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
-              handspun/knitted cashmere
+              handspun/<br />knitted cashmere
             </p>
             <p className="absolute left-[222px] top-[112px] w-[185px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
               plain woven cotton
@@ -454,7 +454,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
             data-node-id="82:215"
           >
             <p className="absolute left-0 top-0 w-[111px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
-              handspun/knitted cashmere
+              handspun/<br />knitted cashmere
             </p>
           </div>
         )}
