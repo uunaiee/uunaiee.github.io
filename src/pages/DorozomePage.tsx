@@ -185,7 +185,7 @@ function DorozomeContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">
-          {`The process involves soaking fabric (typically silk yarn) in sharinbai tannin extract derived from the sharinbai (車輪梅) plant. `}
+          {`The process involves soaking fabric (typically silk yarn) in a tannin extract derived from the sharinbai (車輪梅) plant. `}
         </p>
         <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
         <p className="mb-0 text-[20px] leading-[normal]">
@@ -975,7 +975,7 @@ function DorozomeMobileContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
               Dorozome (mud dyeing) is a traditional Japanese dyeing technique originating in Amami Ōshima.
             </p>
             <p>
-              The process involves soaking fabric (typically silk yarn) in sharinbai tannin extract derived from the sharinbai (車輪梅) plant.
+              The process involves soaking fabric (typically silk yarn) in a tannin extract derived from the sharinbai (車輪梅) plant.
             </p>
             <p>
               Sharinbai dyed fabric is then rubbed into the Ōshima mud, which causes a reaction, turning the fibers a rich brown to black color.
