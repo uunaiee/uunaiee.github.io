@@ -1044,10 +1044,10 @@ function DorozomeMobileContent({ onNavigate, onOpenImage }: DorozomeViewProps) {
 
           <ol className="mt-[16px] list-inside list-decimal space-y-[14px] text-center font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
             <li>
-              1. Recreate the clay’s mineral structure using dry ceramic/cosmetic clays to create a favorable environment for the preferred microbes
+              Recreate the clay’s mineral structure using dry ceramic/cosmetic clays to create a favorable environment for the preferred microbes
             </li>
             <li>
-              2. Get a soil sample from a site with similar microbiology to Ōshima’s mud dyeing fields
+              Get a soil sample from a site with similar microbiology to Ōshima’s mud dyeing fields
             </li>
             <li>
               {'Chemically synthesize '}
