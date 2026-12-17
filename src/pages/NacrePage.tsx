@@ -1,30 +1,30 @@
 import ArtboardShell, { ASSET_PREFIX, useArtboard } from '../components/ArtboardShell';
 import type { NavigateFn } from '../types';
 
-const img114 = `${ASSET_PREFIX}/41a023bbc1a34c33.png`;
-const img2A2 = `${ASSET_PREFIX}/79284a237063b63e.png`;
-const img31 = `${ASSET_PREFIX}/1cfb5d8be5af6ad7.png`;
-const img634 = `${ASSET_PREFIX}/6ed2cd63124968b3.png`;
-const img7A1 = `${ASSET_PREFIX}/e72d58aa6477aca8.png`;
-const img101 = `${ASSET_PREFIX}/aabb34ba6fac6ecf.png`;
-const img113 = `${ASSET_PREFIX}/5e1bf64958fa28e7.png`;
-const img221 = `${ASSET_PREFIX}/6f1ec8d6949794f4.png`;
-const img231 = `${ASSET_PREFIX}/3f12f6ba6b10c367.png`;
-const img141 = `${ASSET_PREFIX}/0737b8237c6dd693.png`;
-const img151 = `${ASSET_PREFIX}/6fc6625948082c19.png`;
-const img18A1 = `${ASSET_PREFIX}/f32b9577eea87f63.png`;
-const img191 = `${ASSET_PREFIX}/323d87c3f6de6892.png`;
-const img171 = `${ASSET_PREFIX}/97e58cd36d2a15f0.png`;
-const img2025 = `${ASSET_PREFIX}/13ade96bb7af10d5.png`;
-const img161 = `${ASSET_PREFIX}/d63113f763988329.png`;
-const img131 = `${ASSET_PREFIX}/bf039560267ba68c.png`;
-const img241 = `${ASSET_PREFIX}/e82ac563c8d98c2a.png`;
-const img211 = `${ASSET_PREFIX}/1a79e1e398ee3157.png`;
-const img12A1 = `${ASSET_PREFIX}/2200b52e362be21f.png`;
-const img91 = `${ASSET_PREFIX}/aa0b43a8a4cb0380.png`;
-const img81 = `${ASSET_PREFIX}/3949b9fcf323e25b.png`;
-const img51 = `${ASSET_PREFIX}/4c16cb921d621cbe.png`;
-const img489 = `${ASSET_PREFIX}/87d16d1b4a61c17a.png`;
+const img114 = `${ASSET_PREFIX}/41a023bbc1a34c33.webp`;
+const img2A2 = `${ASSET_PREFIX}/79284a237063b63e.webp`;
+const img31 = `${ASSET_PREFIX}/1cfb5d8be5af6ad7.webp`;
+const img634 = `${ASSET_PREFIX}/6ed2cd63124968b3.webp`;
+const img7A1 = `${ASSET_PREFIX}/e72d58aa6477aca8.webp`;
+const img101 = `${ASSET_PREFIX}/aabb34ba6fac6ecf.webp`;
+const img113 = `${ASSET_PREFIX}/5e1bf64958fa28e7.webp`;
+const img221 = `${ASSET_PREFIX}/6f1ec8d6949794f4.webp`;
+const img231 = `${ASSET_PREFIX}/3f12f6ba6b10c367.webp`;
+const img141 = `${ASSET_PREFIX}/0737b8237c6dd693.webp`;
+const img151 = `${ASSET_PREFIX}/6fc6625948082c19.webp`;
+const img18A1 = `${ASSET_PREFIX}/f32b9577eea87f63.webp`;
+const img191 = `${ASSET_PREFIX}/323d87c3f6de6892.webp`;
+const img171 = `${ASSET_PREFIX}/97e58cd36d2a15f0.webp`;
+const img2025 = `${ASSET_PREFIX}/13ade96bb7af10d5.webp`;
+const img161 = `${ASSET_PREFIX}/d63113f763988329.webp`;
+const img131 = `${ASSET_PREFIX}/bf039560267ba68c.webp`;
+const img241 = `${ASSET_PREFIX}/e82ac563c8d98c2a.webp`;
+const img211 = `${ASSET_PREFIX}/1a79e1e398ee3157.webp`;
+const img12A1 = `${ASSET_PREFIX}/2200b52e362be21f.webp`;
+const img91 = `${ASSET_PREFIX}/aa0b43a8a4cb0380.webp`;
+const img81 = `${ASSET_PREFIX}/3949b9fcf323e25b.webp`;
+const img51 = `${ASSET_PREFIX}/4c16cb921d621cbe.webp`;
+const img489 = `${ASSET_PREFIX}/87d16d1b4a61c17a.webp`;
 
 const SPREAD_TOPS = [632, 1391, 2150, 2909, 3668, 4427, 5186, 5945, 6704, 7463, 8222, 8981];
 const SPREAD_TOP_OFFSET = 25;
@@ -88,6 +88,8 @@ function NacreMobileContent() {
         <div className="grid grid-cols-2">
           <div className="relative aspect-[600/709] w-full overflow-hidden">
             <img
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              decoding="async"
               alt={`Nacre spread ${idx + 1} left`}
               className={
                 spread.leftCrop
@@ -99,6 +101,8 @@ function NacreMobileContent() {
           </div>
           <div className="relative aspect-[600/709] w-full overflow-hidden">
             <img
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              decoding="async"
               alt={`Nacre spread ${idx + 1} right`}
               className="pointer-events-none size-full object-cover"
               src={spread.right}
@@ -228,72 +232,74 @@ function NacreContent() {
 
       {/* Spread 2 */}
       <div className="absolute left-[156px] top-[1391px] h-[709px] w-[600px]" data-node-id="818:1816">
-        <img alt="Nacre spread 2 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img31} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 2 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img31} />
       </div>
       <div className="absolute left-[756px] top-[1391px] h-[709px] w-[600px]" data-node-id="818:1819">
-        <img alt="Nacre spread 2 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img634} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 2 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img634} />
       </div>
 
       {/* Spread 3 */}
       <div className="absolute left-[156px] top-[2150px] h-[709px] w-[600px]" data-node-id="834:1867">
-        <img alt="Nacre spread 3 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img7A1} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 3 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img7A1} />
       </div>
       <div className="absolute left-[756px] top-[2150px] h-[709px] w-[600px]" data-node-id="818:1823">
-        <img alt="Nacre spread 3 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img101} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 3 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img101} />
       </div>
 
       {/* Spread 4 */}
       <div className="absolute left-[156px] top-[2909px] h-[709px] w-[600px]" data-node-id="818:1824">
-        <img alt="Nacre spread 4 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img113} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 4 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img113} />
       </div>
       <div className="absolute left-[756px] top-[2909px] h-[709px] w-[600px]" data-node-id="818:1835">
-        <img alt="Nacre spread 4 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img221} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 4 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img221} />
       </div>
 
       {/* Spread 5 */}
       <div className="absolute left-[156px] top-[3668px] h-[709px] w-[600px]" data-node-id="818:1836">
-        <img alt="Nacre spread 5 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img231} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 5 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img231} />
       </div>
       <div className="absolute left-[756px] top-[3668px] h-[709px] w-[600px]" data-node-id="818:1827">
-        <img alt="Nacre spread 5 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img141} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 5 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img141} />
       </div>
 
       {/* Spread 6 */}
       <div className="absolute left-[156px] top-[4427px] h-[709px] w-[600px]" data-node-id="818:1828">
-        <img alt="Nacre spread 6 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img151} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 6 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img151} />
       </div>
       <div className="absolute left-[756px] top-[4427px] h-[709px] w-[600px]" data-node-id="818:1838">
-        <img alt="Nacre spread 6 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img18A1} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 6 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img18A1} />
       </div>
 
       {/* Spread 7 */}
       <div className="absolute left-[156px] top-[5186px] h-[709px] w-[600px]" data-node-id="818:1832">
-        <img alt="Nacre spread 7 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img191} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 7 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img191} />
       </div>
       <div className="absolute left-[756px] top-[5186px] h-[709px] w-[600px]" data-node-id="818:1830">
-        <img alt="Nacre spread 7 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img171} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 7 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img171} />
       </div>
 
       {/* Spread 8 */}
       <div className="absolute left-[156px] top-[5945px] h-[709px] w-[600px]" data-node-id="818:1833">
-        <img alt="Nacre spread 8 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img2025} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 8 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img2025} />
       </div>
       <div className="absolute left-[756px] top-[5945px] h-[709px] w-[600px]" data-node-id="818:1829">
-        <img alt="Nacre spread 8 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img161} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 8 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img161} />
       </div>
 
       {/* Spread 9 */}
       <div className="absolute left-[156px] top-[6704px] h-[709px] w-[600px]" data-node-id="818:1826">
-        <img alt="Nacre spread 9 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img131} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 9 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img131} />
       </div>
       <div className="absolute left-[756px] top-[6704px] h-[709px] w-[600px]" data-node-id="818:1837">
-        <img alt="Nacre spread 9 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img241} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 9 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img241} />
       </div>
 
       {/* Spread 10 */}
       <div className="absolute left-[156px] top-[7463px] h-[709px] w-[600px]" data-node-id="818:1834">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Nacre spread 10 left"
             className="absolute left-0 top-[-0.04%] h-[100.41%] w-[100.19%] max-w-none"
             src={img211}
@@ -301,23 +307,23 @@ function NacreContent() {
         </div>
       </div>
       <div className="absolute left-[756px] top-[7463px] h-[709px] w-[600px]" data-node-id="818:1839">
-        <img alt="Nacre spread 10 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img12A1} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 10 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img12A1} />
       </div>
 
       {/* Spread 11 */}
       <div className="absolute left-[156px] top-[8222px] h-[709px] w-[600px]" data-node-id="818:1822">
-        <img alt="Nacre spread 11 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img91} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 11 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img91} />
       </div>
       <div className="absolute left-[756px] top-[8222px] h-[709px] w-[600px]" data-node-id="818:1821">
-        <img alt="Nacre spread 11 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img81} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 11 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img81} />
       </div>
 
       {/* Spread 12 */}
       <div className="absolute left-[156px] top-[8981px] h-[709px] w-[600px]" data-node-id="818:1818">
-        <img alt="Nacre spread 12 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img51} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 12 left" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img51} />
       </div>
       <div className="absolute left-[756px] top-[8981px] h-[709px] w-[600px]" data-node-id="818:1817">
-        <img alt="Nacre spread 12 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img489} />
+        <img loading="lazy" decoding="async" alt="Nacre spread 12 right" className="pointer-events-none absolute inset-0 size-full max-w-none object-cover" src={img489} />
       </div>
 
       {/* 23 interactive blinking page-turn arrows */}

@@ -3,9 +3,9 @@ import type { NavigateFn } from '../types';
 
 const imgBlobModules = `${ASSET_PREFIX}/dd7271c44eae4162.png`;
 const imgBlobMisc = `${ASSET_PREFIX}/b35912f2f80ea599.png`;
-const imgBlobNacre = `${ASSET_PREFIX}/ef254000f0a0e499.png`;
+const imgBlobNacre = `${ASSET_PREFIX}/ef254000f0a0e499.webp`;
 const imgThumbMisc = `${ASSET_PREFIX}/b1629312c6e2b45d.png`;
-const imgThumbNacre = `${ASSET_PREFIX}/seaglass.png`;
+const imgThumbNacre = `${ASSET_PREFIX}/seaglass.webp`;
 
 interface DesignHubPageProps {
   onNavigate: NavigateFn;

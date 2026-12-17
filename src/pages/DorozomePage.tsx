@@ -2,25 +2,25 @@ import { useEffect, useRef, useState } from 'react';
 import ArtboardShell, { ASSET_PREFIX, useArtboard } from '../components/ArtboardShell';
 import type { NavigateFn } from '../types';
 
-const imgImg73172 = `${ASSET_PREFIX}/10011569f5a1cec6.png`;
-const imgImg73182 = `${ASSET_PREFIX}/715cff1749eda378.png`;
-const imgImage1 = `${ASSET_PREFIX}/7a78bbe544f3fa68.png`;
-const imgImage2 = `${ASSET_PREFIX}/3d64b7750578b4d9.png`;
-const imgRectangle5 = `${ASSET_PREFIX}/1e525718ac882e9a.png`;
-const imgRectangle6 = `${ASSET_PREFIX}/4a554f7768726d15.png`;
-const imgStanfordLab = `${ASSET_PREFIX}/9443dd72d8a40092.png`;
-const imgImg75311 = `${ASSET_PREFIX}/d7f86bb8219f2c73.png`;
-const imgImg75321 = `${ASSET_PREFIX}/9df338bb9923b2bb.png`;
-const imgImg91561 = `${ASSET_PREFIX}/38ee1d96726ec57d.png`;
-const imgImg92501 = `${ASSET_PREFIX}/915ca323eb4c55a4.png`;
-const imgImg73931 = `${ASSET_PREFIX}/defae7379721d5b1.png`;
-const imgImg73872 = `${ASSET_PREFIX}/f877535881ff7bd4.png`;
-const imgImg72052 = `${ASSET_PREFIX}/3b63b45dd4fb1294.png`;
-const imgImg74842 = `${ASSET_PREFIX}/9cc543f716225c16.png`;
-const imgImg74732 = `${ASSET_PREFIX}/56829c0ec7bc0d70.png`;
-const imgImg75132 = `${ASSET_PREFIX}/a5df1b1327dd9d83.png`;
-const imgImg74672 = `${ASSET_PREFIX}/81971fc22a92b76d.png`;
-const imgRectangle10 = `${ASSET_PREFIX}/79591bd0a3876e69.png`;
+const imgImg73172 = `${ASSET_PREFIX}/10011569f5a1cec6.webp`;
+const imgImg73182 = `${ASSET_PREFIX}/715cff1749eda378.webp`;
+const imgImage1 = `${ASSET_PREFIX}/7a78bbe544f3fa68.webp`;
+const imgImage2 = `${ASSET_PREFIX}/3d64b7750578b4d9.webp`;
+const imgRectangle5 = `${ASSET_PREFIX}/1e525718ac882e9a.webp`;
+const imgRectangle6 = `${ASSET_PREFIX}/4a554f7768726d15.webp`;
+const imgStanfordLab = `${ASSET_PREFIX}/9443dd72d8a40092.webp`;
+const imgImg75311 = `${ASSET_PREFIX}/d7f86bb8219f2c73.webp`;
+const imgImg75321 = `${ASSET_PREFIX}/9df338bb9923b2bb.webp`;
+const imgImg91561 = `${ASSET_PREFIX}/38ee1d96726ec57d.webp`;
+const imgImg92501 = `${ASSET_PREFIX}/915ca323eb4c55a4.webp`;
+const imgImg73931 = `${ASSET_PREFIX}/defae7379721d5b1.webp`;
+const imgImg73872 = `${ASSET_PREFIX}/f877535881ff7bd4.webp`;
+const imgImg72052 = `${ASSET_PREFIX}/3b63b45dd4fb1294.webp`;
+const imgImg74842 = `${ASSET_PREFIX}/9cc543f716225c16.webp`;
+const imgImg74732 = `${ASSET_PREFIX}/56829c0ec7bc0d70.webp`;
+const imgImg75132 = `${ASSET_PREFIX}/a5df1b1327dd9d83.webp`;
+const imgImg74672 = `${ASSET_PREFIX}/81971fc22a92b76d.webp`;
+const imgRectangle10 = `${ASSET_PREFIX}/79591bd0a3876e69.webp`;
 
 const RESEARCH_FINDINGS = [
   {
@@ -116,6 +116,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Pleasant Grove Farms rice paddy"
             className="absolute left-0 top-0 size-full max-w-none"
             src={imgImg73172}
@@ -140,6 +142,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Irrigation channel at Pleasant Grove Farms"
             className="absolute left-0 top-0 size-full max-w-none"
             src={imgImg73182}
@@ -252,6 +256,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         data-name="image 2"
       >
         <img
+          loading="lazy"
+          decoding="async"
           alt="Sharinbai tannin extract"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
           src={imgImage2}
@@ -517,6 +523,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       >
         <div className="sticky top-0 h-[83px] w-[1512px]">
           <img
+            loading="lazy"
+            decoding="async"
             alt=""
             className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
             src={imgRectangle6}
@@ -558,6 +566,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         data-node-id="321:652"
       >
         <img
+          loading="lazy"
+          decoding="async"
           alt="Stanford University chemistry lab"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
           src={imgStanfordLab}
@@ -635,22 +645,22 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       {/* Bucket & Control sample images */}
       <div className="absolute left-[520px] top-[4855px] h-[276px] w-[207px]" data-node-id="329:653">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Dorozome bucket top view" className="absolute left-0 top-0 size-full max-w-none" src={imgImg75311} />
+          <img loading="lazy" decoding="async" alt="Dorozome bucket top view" className="absolute left-0 top-0 size-full max-w-none" src={imgImg75311} />
         </div>
       </div>
       <div className="absolute left-[782px] top-[4855px] h-[276px] w-[212px]" data-node-id="329:654">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Dorozome bucket close-up" className="absolute left-0 top-[-2.54%] h-[102.54%] w-full max-w-none" src={imgImg75321} />
+          <img loading="lazy" decoding="async" alt="Dorozome bucket close-up" className="absolute left-0 top-[-2.54%] h-[102.54%] w-full max-w-none" src={imgImg75321} />
         </div>
       </div>
       <div className="absolute left-[520px] top-[4449px] h-[278px] w-[208px]" data-node-id="329:656">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Control mud sample on 10/11" className="absolute left-0 top-0 size-full max-w-none" src={imgImg91561} />
+          <img loading="lazy" decoding="async" alt="Control mud sample on 10/11" className="absolute left-0 top-0 size-full max-w-none" src={imgImg91561} />
         </div>
       </div>
       <div className="absolute left-[782px] top-[4449px] h-[278px] w-[212px]" data-node-id="329:657">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Control mud sample on 10/23" className="absolute left-0 top-0 h-[101.8%] w-full max-w-none" src={imgImg92501} />
+          <img loading="lazy" decoding="async" alt="Control mud sample on 10/23" className="absolute left-0 top-0 h-[101.8%] w-full max-w-none" src={imgImg92501} />
         </div>
       </div>
 
@@ -669,7 +679,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
 
       <div className="absolute left-[512px] top-[5447px] h-[290px] w-[489px]" data-node-id="334:666">
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Cotton test swatches comparing bucket and control bottle" className="absolute left-0 top-0 h-[126.65%] w-full max-w-none" src={imgImg73931} />
+          <img loading="lazy" decoding="async" alt="Cotton test swatches comparing bucket and control bottle" className="absolute left-0 top-0 h-[126.65%] w-full max-w-none" src={imgImg73931} />
         </div>
       </div>
 
@@ -681,7 +691,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:669')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 1: Undyed shifu fabric" className="absolute left-0 top-0 size-full max-w-none" src={imgImg73872} />
+          <img loading="lazy" decoding="async" alt="Step 1: Undyed shifu fabric" className="absolute left-0 top-0 size-full max-w-none" src={imgImg73872} />
         </div>
         {hoveredId === '336:669' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[227px]" data-node-id="465:200">
@@ -699,7 +709,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:670')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 2: Initial tannin soak" className="absolute left-[-22.16%] top-[-0.12%] h-full w-[126.98%] max-w-none" src={imgImg72052} />
+          <img loading="lazy" decoding="async" alt="Step 2: Initial tannin soak" className="absolute left-[-22.16%] top-[-0.12%] h-full w-[126.98%] max-w-none" src={imgImg72052} />
         </div>
         {hoveredId === '336:670' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[227px]" data-node-id="468:203">
@@ -717,7 +727,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:674')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 3: First dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74672} />
+          <img loading="lazy" decoding="async" alt="Step 3: First dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74672} />
         </div>
         {hoveredId === '336:674' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[227px]" data-node-id="468:209">
@@ -735,7 +745,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:672')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 4: Color became more brown after drying" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74732} />
+          <img loading="lazy" decoding="async" alt="Step 4: Color became more brown after drying" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74732} />
         </div>
         {hoveredId === '336:672' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[402px]" data-node-id="468:213">
@@ -753,7 +763,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:671')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 5: Second dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74842} />
+          <img loading="lazy" decoding="async" alt="Step 5: Second dorozome vat soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg74842} />
         </div>
         {hoveredId === '336:671' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[277px]" data-node-id="468:217">
@@ -771,7 +781,7 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
         {...bindHover('336:673')}
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img alt="Step 6: Final color after the second soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg75132} />
+          <img loading="lazy" decoding="async" alt="Step 6: Final color after the second soak" className="absolute left-0 top-0 size-full max-w-none" src={imgImg75132} />
         </div>
         {hoveredId === '336:673' && (
           <div className="pointer-events-none absolute left-0 top-[352px] z-20 h-[67px] w-[329px]" data-node-id="468:221">
@@ -797,6 +807,8 @@ function DorozomeContent({ onNavigate }: DorozomePageProps) {
       >
         <div className="sticky top-0 h-[83px] w-[1512px]">
           <img
+            loading="lazy"
+            decoding="async"
             alt=""
             className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
             src={imgRectangle10}
@@ -965,6 +977,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             <div>
               <div className="relative aspect-[303/405] w-full overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Sharinbai tannin extract"
                   className="pointer-events-none size-full object-cover"
                   src={imgImage2}
@@ -1030,7 +1044,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
       {/* PROCESS SECTION */}
       <section id="dorozome-mobile-process" className="relative mt-[44px]">
         <div className="sticky top-0 z-[31] h-[56px] w-full">
-          <img alt="" className="pointer-events-none size-full object-cover" src={imgRectangle6} />
+          <img loading="lazy" decoding="async" alt="" className="pointer-events-none size-full object-cover" src={imgRectangle6} />
         </div>
 
         <div className="mx-auto max-w-[430px] px-[16px] pt-[12px]">
@@ -1079,6 +1093,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             <div>
               <div className="relative aspect-[288/384] w-full overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Pleasant Grove Farms rice paddy"
                   className="pointer-events-none size-full object-cover"
                   src={imgImg73172}
@@ -1092,6 +1108,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             <div>
               <div className="relative aspect-[288/384] w-full overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Irrigation channel at Pleasant Grove Farms"
                   className="pointer-events-none size-full object-cover"
                   src={imgImg73182}
@@ -1122,6 +1140,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
 
           <div className="mx-auto mt-[16px] w-[240px] aspect-[292/389] overflow-hidden">
             <img
+              loading="lazy"
+              decoding="async"
               alt="Stanford University chemistry lab"
               className="pointer-events-none size-full object-cover"
               src={imgStanfordLab}
@@ -1133,7 +1153,7 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
       {/* DYEING SECTION */}
       <section id="dorozome-mobile-dyeing" className="relative mt-[44px]">
         <div className="sticky top-0 z-[32] h-[56px] w-full">
-          <img alt="" className="pointer-events-none size-full object-cover" src={imgRectangle10} />
+          <img loading="lazy" decoding="async" alt="" className="pointer-events-none size-full object-cover" src={imgRectangle10} />
         </div>
 
         <div className="mx-auto max-w-[430px] px-[16px] pt-[12px]">
@@ -1160,13 +1180,13 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
               <div>
                 <p className="mb-[4px] font-['Helvetica:Regular'] text-[14px] text-black">10/11</p>
                 <div className="relative aspect-[208/278] w-full overflow-hidden">
-                  <img alt="Control mud sample on 10/11" className="pointer-events-none size-full object-cover" src={imgImg91561} />
+                  <img loading="lazy" decoding="async" alt="Control mud sample on 10/11" className="pointer-events-none size-full object-cover" src={imgImg91561} />
                 </div>
               </div>
               <div>
                 <p className="mb-[4px] font-['Helvetica:Regular'] text-[14px] text-black">10/23</p>
                 <div className="relative aspect-[212/278] w-full overflow-hidden">
-                  <img alt="Control mud sample on 10/23" className="pointer-events-none absolute left-0 top-0 h-[101.8%] w-full max-w-none" src={imgImg92501} />
+                  <img loading="lazy" decoding="async" alt="Control mud sample on 10/23" className="pointer-events-none absolute left-0 top-0 h-[101.8%] w-full max-w-none" src={imgImg92501} />
                 </div>
               </div>
             </div>
@@ -1180,10 +1200,10 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
             <p className="mb-[4px] text-center font-['Helvetica:Regular'] text-[14px] text-black">10/23</p>
             <div className="grid grid-cols-2 gap-[12px]">
               <div className="relative aspect-[207/276] w-full overflow-hidden">
-                <img alt="Dorozome bucket top view" className="pointer-events-none size-full object-cover" src={imgImg75311} />
+                <img loading="lazy" decoding="async" alt="Dorozome bucket top view" className="pointer-events-none size-full object-cover" src={imgImg75311} />
               </div>
               <div className="relative aspect-[212/276] w-full overflow-hidden">
-                <img alt="Dorozome bucket close-up" className="pointer-events-none absolute left-0 top-[-2.54%] h-[102.54%] w-full max-w-none" src={imgImg75321} />
+                <img loading="lazy" decoding="async" alt="Dorozome bucket close-up" className="pointer-events-none absolute left-0 top-[-2.54%] h-[102.54%] w-full max-w-none" src={imgImg75321} />
               </div>
             </div>
             <p className="mt-[8px] text-center font-['Helvetica:Regular'] text-[15px] text-black">
@@ -1197,6 +1217,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
 
           <div className="relative mt-[14px] aspect-[489/290] w-full overflow-hidden">
             <img
+              loading="lazy"
+              decoding="async"
               alt="Cotton test swatches comparing bucket and control bottle"
               className="pointer-events-none absolute left-0 top-0 h-[126.65%] w-full max-w-none"
               src={imgImg73931}
@@ -1229,6 +1251,8 @@ function DorozomeMobileContent({ onNavigate }: DorozomePageProps) {
                 </span>
                 <div className="relative aspect-[264/352] w-full overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     alt={`Step ${step.num} ${step.caption}`}
                     className={`pointer-events-none ${step.imgClass}`}
                     src={step.img}
