@@ -56,20 +56,13 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
               Since October 2024, I’ve been spinning yarn with the end goal of weaving it in the future.
             </p>
             <p>
-              As of October 2026, I’ve begun weaving test samples at the Kala Art Institute in Berkeley, CA
+              As of October 2026, I’ve woven various test samples at the Kala Art Institute in Berkeley, CA.
             </p>
           </div>
-
-          <p className="mt-[14px] font-['Helvetica:Regular'] text-[13px] not-italic text-black/65">
-            (Tap images for details &amp; zoom)
-          </p>
-
           <div className="mt-[12px] grid grid-cols-2 gap-[12px]">
             {/* 1. Drop spindle */}
-            <button
-              type="button"
-              onClick={() => setHoveredId((prev) => (prev === '82:229' ? null : '82:229'))}
-              className="block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+            <div
+              className="block w-full self-start border-0 bg-transparent p-0 text-left"
             >
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">1.</span>
               <div className="relative aspect-[296/390] w-full overflow-hidden">
@@ -80,21 +73,17 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none absolute left-[-11.8%] top-[-13.21%] h-[113.21%] w-[111.8%] max-w-none"
                   src={imgImg96771}
                 />
-                {hoveredId === '82:229' && (
-                  <div className="absolute inset-0 flex items-end bg-black/45 p-[10px]">
-                    <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
-                      Spinning of the cashmere fiber with a drop spindle
-                    </p>
-                  </div>
-                )}
               </div>
-            </button>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Spinning of the cashmere fiber with a drop spindle
+              </span>
+            </div>
 
             {/* 2. Unwound yarn */}
             <button
               type="button"
               onClick={() => openImage(imgImg96801, 'Unwound handspun yarn')}
-              className="block w-full cursor-zoom-in border-0 bg-transparent p-0 text-left"
+              className="block w-full self-start cursor-zoom-in border-0 bg-transparent p-0 text-left"
             >
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">2.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden bg-white">
@@ -105,19 +94,15 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none absolute left-0 top-[-23.39%] h-[123.82%] w-[122.37%] max-w-none"
                   src={imgImg96801}
                 />
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent p-[8px]">
-                  <p className="font-['Helvetica:Regular'] text-[12px] not-italic leading-[1.3] text-white">
-                    Unwound yarn (Tap to expand)
-                  </p>
-                </div>
               </div>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Unwound yarn (Tap to expand)
+              </span>
             </button>
 
             {/* 3. Creating warp */}
-            <button
-              type="button"
-              onClick={() => setHoveredId((prev) => (prev === '82:232' ? null : '82:232'))}
-              className="block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+            <div
+              className="block w-full self-start border-0 bg-transparent p-0 text-left"
             >
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">3.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden">
@@ -128,21 +113,17 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none size-full object-cover"
                   src={imgImg71011}
                 />
-                {hoveredId === '82:232' && (
-                  <div className="absolute inset-0 flex items-end bg-black/45 p-[10px]">
-                    <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
-                      Creating the warp before weaving
-                    </p>
-                  </div>
-                )}
               </div>
-            </button>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Creating the warp before weaving
+              </span>
+            </div>
 
             {/* 4. In progress weaving sample */}
             <button
               type="button"
               onClick={() => openImage(imgImg71051, 'In progress weaving sample on loom')}
-              className="block w-full cursor-zoom-in border-0 bg-transparent p-0 text-left"
+              className="block w-full self-start cursor-zoom-in border-0 bg-transparent p-0 text-left"
             >
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">4.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden bg-white">
@@ -153,12 +134,10 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none size-full object-cover"
                   src={imgImg71051}
                 />
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent p-[8px]">
-                  <p className="font-['Helvetica:Regular'] text-[12px] not-italic leading-[1.3] text-white">
-                    In progress weaving sample (Tap to expand)
-                  </p>
-                </div>
               </div>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                In progress weaving sample (Tap to expand)
+              </span>
             </button>
           </div>
 
@@ -168,10 +147,9 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
             <button
               type="button"
               onClick={() => openImage(imgImg75882, 'My first weaving sample using various handspun yarns', 90)}
-              className="relative mx-auto block w-[230px] cursor-zoom-in overflow-hidden border-0 bg-white p-0 text-left"
-              style={{ height: 306 }}
+              className="mx-auto block w-[230px] cursor-zoom-in border-0 bg-white p-0 text-left"
             >
-              <div className="absolute inset-0 flex items-center justify-center">
+              <div className="relative flex h-[306px] items-center justify-center overflow-hidden">
                 <div className="flex-none rotate-90">
                   <div className="relative overflow-hidden" style={{ width: 306, height: 230 }}>
                     <img
@@ -184,11 +162,9 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   </div>
                 </div>
               </div>
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-[10px]">
-                <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
-                  My first weaving sample using various handspun yarns (Tap to expand)
-                </p>
-              </div>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                My first weaving sample using various handspun yarns (Tap to expand)
+              </span>
             </button>
           </div>
         </div>
@@ -216,46 +192,34 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
 
           <div className="mt-[18px] grid grid-cols-2 gap-[12px]">
             {/* Washi yarn cone */}
-            <button
-              type="button"
-              onClick={() => setHoveredId((prev) => (prev === '100:275' ? null : '100:275'))}
-              className="relative block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+            <div
+              className="relative block w-full self-start border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[331/441] w-full overflow-hidden">
                 <img loading="lazy" decoding="async" alt="Washi paper yarn spool" className="pointer-events-none size-full object-cover" src={imgImg75892} />
-                {hoveredId === '100:275' && (
-                  <div className="absolute inset-0 flex items-end bg-black/50 p-[10px]">
-                    <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
-                      Washi yarn from Eisuke Matsuhisa paper house in Gifu, Japan
-                    </p>
-                  </div>
-                )}
               </div>
-            </button>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Washi yarn from Eisuke Matsuhisa paper house in Gifu, Japan
+              </span>
+            </div>
 
             {/* Preparing warp */}
-            <button
-              type="button"
-              onClick={() => setHoveredId((prev) => (prev === '100:273' ? null : '100:273'))}
-              className="relative block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+            <div
+              className="relative block w-full self-start border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[250/326] w-full overflow-hidden">
                 <img loading="lazy" decoding="async" alt="Preparing the warp" className="pointer-events-none size-full object-cover" src={imgImg74092} />
-                {hoveredId === '100:273' && (
-                  <div className="absolute inset-0 flex items-end bg-black/50 p-[10px]">
-                    <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
-                      Preparing the warp
-                    </p>
-                  </div>
-                )}
               </div>
-            </button>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Preparing the warp
+              </span>
+            </div>
 
             {/* Silk warp + washi weft */}
             <button
               type="button"
               onClick={() => openImage(imgImg71852, 'Sample woven with a silk warp and washi weft')}
-              className="relative block w-full cursor-zoom-in border-0 bg-transparent p-0 text-left"
+              className="relative block w-full self-start cursor-zoom-in border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[317/422] w-full overflow-hidden bg-white">
                 <img
@@ -265,19 +229,17 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none absolute left-[-23.42%] top-[-16.02%] h-[124.07%] w-[124.14%] max-w-none"
                   src={imgImg71852}
                 />
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-[8px]">
-                  <p className="font-['Helvetica:Regular'] text-[12px] not-italic leading-[1.3] text-white">
-                    Sample woven with a silk warp and washi weft (Tap to expand)
-                  </p>
-                </div>
               </div>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                Sample woven with a silk warp and washi weft (Tap to expand)
+              </span>
             </button>
 
             {/* 100% washi sample */}
             <button
               type="button"
               onClick={() => openImage(imgImg73922, '100% washi fabric sample')}
-              className="relative block w-full cursor-zoom-in border-0 bg-transparent p-0 text-left"
+              className="relative block w-full self-start cursor-zoom-in border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[316/422] w-full overflow-hidden bg-white">
                 <img
@@ -287,12 +249,10 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
                   className="pointer-events-none size-full object-cover"
                   src={imgImg73922}
                 />
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-[8px]">
-                  <p className="font-['Helvetica:Regular'] text-[12px] not-italic leading-[1.3] text-white">
-                    100% washi fabric sample (Tap to expand)
-                  </p>
-                </div>
               </div>
+              <span className="mt-[6px] block font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-black">
+                100% washi fabric sample (Tap to expand)
+              </span>
             </button>
           </div>
         </div>
@@ -446,11 +406,11 @@ const openImage = (src: string, alt: string, rotate?: number) => setSelectedImag
           data-node-id="82:251"
         >
           <p className="mb-0 leading-[normal]">
-            Since October 2024, I’ve been spinning yarn with the end goal of with weaving it in the future.
+            Since October 2024, I’ve been spinning yarn with the end goal of weaving it in the future.
           </p>
           <p className="mb-0 leading-[normal]">&#8203;</p>
           <p className="leading-[normal]">
-            As of October 2026, I’ve woven various test samples at the Kala Art Institute in Berkeley, CA
+            As of October 2026, I’ve woven various test samples at the Kala Art Institute in Berkeley, CA.
           </p>
         </div>
 
