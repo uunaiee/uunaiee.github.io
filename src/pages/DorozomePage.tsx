@@ -24,7 +24,7 @@ const imgImg74672 = `${ASSET_PREFIX}/81971fc22a92b76d.webp`;
 const imgRectangle10 = `${ASSET_PREFIX}/79591bd0a3876e69.webp`;
 
 // ADDED CAPTION: edit the text between the quotes (shows on desktop and mobile)
-const SWATCH_CAPTION = 'Bottle sample \u00A0 bucket sample \u00A0 tannin-only sample';
+const SWATCH_CAPTION = 'Bottle sample \u00A0 \u00A0 bucket sample \u00A0 tannin-only sample';
 
 const RESEARCH_FINDINGS = [
   {
