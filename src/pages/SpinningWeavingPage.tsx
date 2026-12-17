@@ -2,17 +2,17 @@ import { useState } from 'react';
 import ArtboardShell, { ASSET_PREFIX } from '../components/ArtboardShell';
 import type { NavigateFn } from '../types';
 
-const imgImg73922 = `${ASSET_PREFIX}/f8a0b159a83689df.png`;
-const imgImg71852 = `${ASSET_PREFIX}/4330efcd2a38f78a.png`;
-const imgImg96801 = `${ASSET_PREFIX}/e4424c4b9e562543.png`;
-const imgImg71051 = `${ASSET_PREFIX}/6e1f3595cc3f08f0.png`;
-const imgImg75882 = `${ASSET_PREFIX}/bf19308441d1b7de.png`;
+const imgImg73922 = `${ASSET_PREFIX}/f8a0b159a83689df.webp`;
+const imgImg71852 = `${ASSET_PREFIX}/4330efcd2a38f78a.webp`;
+const imgImg96801 = `${ASSET_PREFIX}/e4424c4b9e562543.webp`;
+const imgImg71051 = `${ASSET_PREFIX}/6e1f3595cc3f08f0.webp`;
+const imgImg75882 = `${ASSET_PREFIX}/bf19308441d1b7de.webp`;
 const imgRectangle3 = `${ASSET_PREFIX}/bdf79c8a489ca913.png`;
-const imgImg96771 = `${ASSET_PREFIX}/bf959ace96ae61ef.png`;
-const imgImg71011 = `${ASSET_PREFIX}/6c95c0456ceff1ed.png`;
+const imgImg96771 = `${ASSET_PREFIX}/bf959ace96ae61ef.webp`;
+const imgImg71011 = `${ASSET_PREFIX}/6c95c0456ceff1ed.webp`;
 const imgRectangle4 = `${ASSET_PREFIX}/a2d3c4e762edcf1c.png`;
-const imgImg74092 = `${ASSET_PREFIX}/947a70a2864aa16b.png`;
-const imgImg75892 = `${ASSET_PREFIX}/afdfb7b210cf189c.png`;
+const imgImg74092 = `${ASSET_PREFIX}/947a70a2864aa16b.webp`;
+const imgImg75892 = `${ASSET_PREFIX}/afdfb7b210cf189c.webp`;
 
 interface SpinningWeavingPageProps {
   onNavigate: NavigateFn;
@@ -76,6 +76,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">1.</span>
               <div className="relative aspect-[296/390] w-full overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Spinning cashmere fiber with a drop spindle"
                   className="pointer-events-none absolute left-[-11.8%] top-[-13.21%] h-[113.21%] w-[111.8%] max-w-none"
                   src={imgImg96771}
@@ -100,6 +102,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">2.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden bg-white">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Unwound handspun yarn"
                   className="pointer-events-none absolute max-w-none transition-all duration-300 ease-in"
                   style={
@@ -126,6 +130,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">3.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Creating the warp before weaving"
                   className="pointer-events-none size-full object-cover"
                   src={imgImg71011}
@@ -150,6 +156,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               <span className="mb-[4px] block font-['Helvetica:Regular'] text-[18px] text-black">4.</span>
               <div className="relative aspect-[296/394] w-full overflow-hidden bg-white">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="In progress weaving sample on loom"
                   className="pointer-events-none absolute max-w-none transition-all duration-300 ease-out"
                   style={
@@ -182,6 +190,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
                 <div className="flex-none rotate-90">
                   <div className="relative overflow-hidden" style={{ width: 306, height: 230 }}>
                     <img
+                      loading="lazy"
+                      decoding="async"
                       alt="My first weaving sample using various handspun yarns"
                       className="pointer-events-none absolute max-w-none transition-all duration-300 ease-in"
                       style={
@@ -233,7 +243,7 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               className="relative block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[331/441] w-full overflow-hidden">
-                <img alt="Washi paper yarn spool" className="pointer-events-none size-full object-cover" src={imgImg75892} />
+                <img loading="lazy" decoding="async" alt="Washi paper yarn spool" className="pointer-events-none size-full object-cover" src={imgImg75892} />
                 {hoveredId === '100:275' && (
                   <div className="absolute inset-0 flex items-end bg-black/50 p-[10px]">
                     <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
@@ -251,7 +261,7 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               className="relative block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
             >
               <div className="relative aspect-[250/326] w-full overflow-hidden">
-                <img alt="Preparing the warp for shifu" className="pointer-events-none size-full object-cover" src={imgImg74092} />
+                <img loading="lazy" decoding="async" alt="Preparing the warp for shifu" className="pointer-events-none size-full object-cover" src={imgImg74092} />
                 {hoveredId === '100:273' && (
                   <div className="absolute inset-0 flex items-end bg-black/50 p-[10px]">
                     <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
@@ -271,6 +281,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
             >
               <div className="relative aspect-[317/422] w-full overflow-hidden bg-white">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="Sample woven with a silk warp and washi weft"
                   className="pointer-events-none absolute max-w-none transition-all duration-300 ease-in"
                   style={
@@ -298,6 +310,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
             >
               <div className="relative aspect-[316/422] w-full overflow-hidden bg-white">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   alt="100% washi fabric sample"
                   className="pointer-events-none absolute max-w-none transition-all duration-300 ease-in"
                   style={
@@ -380,6 +394,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Spinning cashmere fiber with a drop spindle"
             className="absolute left-[-11.8%] top-[-13.21%] h-[113.21%] w-[111.8%] max-w-none"
             src={imgImg96771}
@@ -408,6 +424,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Creating the warp before weaving"
             className="absolute left-0 top-0 size-full max-w-none"
             src={imgImg71011}
@@ -508,6 +526,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Preparing the warp for shifu"
             className="absolute left-0 top-0 size-full max-w-none"
             src={imgImg74092}
@@ -536,6 +556,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
       >
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <img
+            loading="lazy"
+            decoding="async"
             alt="Washi paper yarn spool"
             className="absolute left-0 top-0 size-full max-w-none"
             src={imgImg75892}
@@ -580,6 +602,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
               <div className="relative h-[295px] w-[394px]" data-name="IMG_7588 2">
                 <div className="pointer-events-none absolute inset-0 overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     alt="My first weaving sample using various handspun yarns"
                     className="absolute max-w-none transition-all duration-300 ease-in"
                     style={
@@ -624,6 +648,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
         >
           <div className="pointer-events-none absolute inset-0 overflow-hidden">
             <img
+              loading="lazy"
+              decoding="async"
               alt="In progress weaving sample on loom"
               className="absolute max-w-none transition-all duration-300 ease-out"
               style={
@@ -665,6 +691,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
           <div className="absolute left-0 top-0 h-[390px] w-[297px]" data-name="IMG_9680 1">
             <div className="pointer-events-none absolute inset-0 overflow-hidden">
               <img
+                loading="lazy"
+                decoding="async"
                 alt="Unwound handspun yarn"
                 className="absolute max-w-none transition-all duration-300 ease-in"
                 style={
@@ -728,6 +756,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
           <div className="absolute left-0 top-0 h-[422px] w-[317px]" data-name="IMG_7185 2">
             <div className="pointer-events-none absolute inset-0 overflow-hidden">
               <img
+                loading="lazy"
+                decoding="async"
                 alt="Sample woven with a silk warp and washi weft"
                 className="absolute max-w-none transition-all duration-300 ease-in"
                 style={
@@ -769,6 +799,8 @@ export default function SpinningWeavingPage({ onNavigate }: SpinningWeavingPageP
           <div className="absolute left-0 top-0 h-[422px] w-[316px]" data-name="IMG_7392 2">
             <div className="pointer-events-none absolute inset-0 overflow-hidden">
               <img
+                loading="lazy"
+                decoding="async"
                 alt="100% washi fabric sample"
                 className="absolute max-w-none transition-all duration-300 ease-in"
                 style={

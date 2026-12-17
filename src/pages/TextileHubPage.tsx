@@ -6,7 +6,7 @@ const imgBlobDorozome = `${ASSET_PREFIX}/16c98afab2e11075.webp`;
 const imgBlobIndigo = `${ASSET_PREFIX}/592ae520684cea9c.png`;
 const imgThumbPersimmon = `${ASSET_PREFIX}/3df8146713177378.png`;
 const imgThumbIndigo = `${ASSET_PREFIX}/ec7fe53c6e855f6c.png`;
-const imgThumbSpinning = `${ASSET_PREFIX}/bf19308441d1b7de.png`;
+const imgThumbSpinning = `${ASSET_PREFIX}/bf19308441d1b7de.webp`;
 const imgThumbDorozome1 = `${ASSET_PREFIX}/715cff1749eda378.webp`;
 const imgThumbDorozome2 = `${ASSET_PREFIX}/ec053bf719a0986c.webp`;
 
