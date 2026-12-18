@@ -21,7 +21,7 @@ const VIDEO_ITEMS: VideoEmbedItem[] = [
     embedUrl: 'https://www.youtube.com/embed/sSHYW5UPCOs',
     paragraphs: [
       'A wintertime reflection on loss.',
-      'Traditionally and digitally animated using vintage letraset, soft sculpture, Procreate, and Processing.',
+      'Traditionally and digitally animated using vintage Letraset, soft sculpture, Procreate, and Processing.',
       'Original sound composed in FL Studio.',
     ],
     left: 156,
@@ -48,7 +48,7 @@ const VIDEO_ITEMS: VideoEmbedItem[] = [
     embedUrl: 'https://www.youtube.com/embed/MKvyS_56U-s',
     paragraphs: [
       'Reimagined visuals for Dua Saleh’s “hellbound”.',
-      'Traditionally animated using vintage letraset.',
+      'Traditionally animated using vintage Letraset.',
     ],
     left: 175,
     top: 2963,
@@ -212,7 +212,7 @@ export default function AnimationSoundPage({ onNavigate }: AnimationSoundPagePro
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="mb-0 font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            Traditionally and digitally animated using vintage letraset, soft sculpture, Procreate, and Processing.
+            Traditionally and digitally animated using vintage Letraset, soft sculpture, Procreate, and Processing.
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
@@ -248,7 +248,7 @@ export default function AnimationSoundPage({ onNavigate }: AnimationSoundPagePro
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            Traditionally animated using vintage letraset.
+            Traditionally animated using vintage Letraset.
           </p>
         </div>
 
