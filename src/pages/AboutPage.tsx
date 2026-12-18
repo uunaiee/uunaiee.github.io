@@ -36,7 +36,7 @@ export default function AboutPage({ onNavigate }: AboutPageProps) {
 
         <p>
           {
-            'Andrew graduated from the Rhode Island School of Design in 2024 with a BFA in Illustration. He is adopted and of Chinese descent with a multi-cultural background. Currently based in the San Fransisco Bay Area, Andrew has also lived in Beijing, Seoul, Seattle, and New York.\u00a0'
+            'Andrew graduated from the Rhode Island School of Design in 2024 with a BFA in Illustration. He is adopted and of Chinese descent with a multi-cultural background. Currently based in the San Francisco Bay Area, Andrew has also lived in Beijing, Seoul, Seattle, and New York.\u00a0'
           }
         </p>
 
