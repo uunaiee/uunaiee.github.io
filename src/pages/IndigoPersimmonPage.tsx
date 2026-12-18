@@ -10,6 +10,7 @@ const imgImg71092 = `${ASSET_PREFIX}/878f60c67cb57d1e.png`;
 const imgImg66581 = `${ASSET_PREFIX}/259e9103093bd95d.png`;
 const imgImg69531 = `${ASSET_PREFIX}/6d270f172ed53d50.png`;
 const imgImg70661 = `${ASSET_PREFIX}/250416121d76e8a3.png`;
+const imgIndigoKnit = `${ASSET_PREFIX}/armwarmer.png`;
 const imgRectangle1 = `${ASSET_PREFIX}/2d653edad72c2b79.png`;
 const imgRectangle2 = `${ASSET_PREFIX}/06814fd343bfc301.png`;
 
@@ -113,6 +114,26 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
               </div>
             </button>
 
+            {/* Indigo Weave */}
+            <button
+              type="button"
+              onClick={() => toggleMobileDetail('30:133')}
+              className="block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+            >
+              <div className="relative aspect-square w-full overflow-hidden">
+                <img
+                  alt="Weaving sample using indigo dyed yarns"
+                  className="pointer-events-none size-full object-cover"
+                  src={imgImg71092}
+                />
+              </div>
+              {hoveredId === '30:133' && (
+                <p className="mt-[6px] font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-[#4a7487]">
+                  A weaving sample using dyed yarns
+                </p>
+              )}
+            </button>
+
             {/* Indigo Yarn Dye 2 */}
             <button
               type="button"
@@ -135,24 +156,26 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
               </div>
             </button>
 
-            {/* Indigo Weave */}
+           {/* Indigo TBD placeholder */}
             <button
               type="button"
-              onClick={() => toggleMobileDetail('30:133')}
-              className="block w-full cursor-pointer border-0 bg-transparent p-0 text-left"
+              onClick={() => toggleMobileDetail('indigo-tbd')}
+              className="relative col-span-2 mx-auto block w-[calc(50%-6px)] cursor-pointer border-0 bg-transparent p-0 text-left"
             >
-              <div className="relative aspect-square w-full overflow-hidden">
+              <div className="relative aspect-[318/426] w-full overflow-hidden">
                 <img
-                  alt="Weaving sample using indigo dyed yarns"
+                  alt="Arm warmer knitted from the dyed yarn"
                   className="pointer-events-none size-full object-cover"
-                  src={imgImg71092}
+                  src={imgIndigoKnit}
                 />
+                {hoveredId === 'indigo-tbd' && (
+                  <div className="absolute inset-0 flex items-end bg-black/45 p-[10px]">
+                    <p className="font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-white">
+                      Arm warmer knitted from the dyed yarn
+                    </p>
+                  </div>
+                )}
               </div>
-              {hoveredId === '30:133' && (
-                <p className="mt-[6px] font-['Helvetica:Regular'] text-[13px] not-italic leading-[1.35] text-[#4a7487]">
-                  A weaving sample using dyed yarns
-                </p>
-              )}
             </button>
           </div>
         </div>
@@ -295,37 +318,11 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
           </div>
           {hoveredId === '27:126' && (
             <div
-              className="pointer-events-none absolute left-0 top-[521px] z-20 h-[128px] w-[480px] opacity-80"
+              className="pointer-events-none absolute left-0 top-[521px] z-20 h-[128px] w-[480px] opacity-100"
               data-node-id="62:197"
             >
               <p className="absolute left-0 top-0 w-[359px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-[#4a7487]">
                 After about a month of fermentation, I successfully dyed two skeins of handspun cashmere yarn
-              </p>
-            </div>
-          )}
-        </div>
-
-        {/* Indigo Yarn Dye 2 (30:132) + Overlay 76:201 at (65, 336) */}
-        <div
-          className="absolute left-[421px] top-[946px] h-[390px] w-[318px] cursor-zoom-in outline-none"
-          data-node-id="30:132"
-          data-name="IMG_7015 1"
-          {...bindHoverAndExpand('30:132', imgImg70151, 'In progress yarn dyeing')}
-        >
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            <img
-              alt="In progress yarn dyeing"
-              className="absolute left-0 top-[-4.44%] h-[115.73%] w-full max-w-none"
-              src={imgImg70151}
-            />
-          </div>
-          {hoveredId === '30:132' && (
-            <div
-              className="pointer-events-none absolute left-[65px] top-[336px] z-20 h-[41px] w-[232px] opacity-80"
-              data-node-id="76:201"
-            >
-              <p className="absolute left-0 top-0 w-[359px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
-                In progress yarn dyeing
               </p>
             </div>
           )}
@@ -359,7 +356,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
 
         {/* Indigo Weave (30:133) + Overlay 62:193 at (0, -31) */}
         <div
-          className="absolute left-[1027px] top-[664px] size-[397px] cursor-zoom-in outline-none"
+          className="absolute left-[1005px] top-[490px] size-[397px] cursor-zoom-in outline-none"
           data-node-id="30:133"
           data-name="IMG_7109 2"
           {...bindHoverAndExpand('30:133', imgImg71092, 'Weaving sample using indigo dyed yarns')}
@@ -371,11 +368,57 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
           />
           {hoveredId === '30:133' && (
             <div
-              className="pointer-events-none absolute left-0 top-[-31px] z-20 h-[62px] w-[525px] opacity-80"
+              className="pointer-events-none absolute left-0 top-[-31px] z-20 h-[62px] w-[525px] opacity-100"
               data-node-id="62:193"
             >
               <p className="absolute left-0 top-[-1px] w-[347px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-[#4a7487]">
                 A weaving sample using dyed yarns
+              </p>
+            </div>
+          )}
+        </div>
+
+        {/* Indigo Yarn Dye 2 (30:132) + Overlay 76:201 at (65, 336) */}
+        <div
+          className="absolute left-[391px] top-[934px] h-[390px] w-[318px] cursor-zoom-in outline-none"
+          data-node-id="30:132"
+          data-name="IMG_7015 1"
+          {...bindHoverAndExpand('30:132', imgImg70151, 'In progress yarn dyeing')}
+        >
+          <div className="pointer-events-none absolute inset-0 overflow-hidden">
+            <img
+              alt="In progress yarn dyeing"
+              className="absolute left-0 top-[-4.44%] h-[115.73%] w-full max-w-none"
+              src={imgImg70151}
+            />
+          </div>
+          {hoveredId === '30:132' && (
+            <div
+              className="pointer-events-none absolute left-[65px] top-[336px] z-20 h-[41px] w-[232px] opacity-100"
+              data-node-id="76:201"
+            >
+              <p className="absolute left-0 top-0 w-[359px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
+                In progress yarn dyeing
+              </p>
+            </div>
+          )}
+        </div>
+
+        {/* Indigo TBD placeholder */}
+        <div
+          className="absolute left-[884px] top-[943px] h-[426px] w-[318px] cursor-zoom-in outline-none"
+          data-name="tbd"
+          {...bindHoverAndExpand('indigo-tbd', imgIndigoKnit, 'Arm warmer knitted from the dyed yarn')}
+        >
+          <img
+            alt="Arm warmer knitted from the dyed yarn"
+            className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
+            src={imgIndigoKnit}
+          />
+          {hoveredId === 'indigo-tbd' && (
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 p-[14px]">
+              <p className="[word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-white">
+                Arm warmer knitted from the dyed yarn
               </p>
             </div>
           )}
