@@ -87,7 +87,7 @@ const VIDEO_ITEMS: VideoEmbedItem[] = [
     title: 'FKA Twigs - home with you Re-dub (2023)',
     embedUrl: 'https://www.youtube.com/embed/L4O4bUtly2o',
     paragraphs: [
-      'Reimagined audio using the visuals and vocals of FKA Twigs’ “home with you”. Through merging diagetic and non-diagetic sound, I attempted to create a dreamlike atmosphere where reality and the inner world become blurred',
+      'Reimagined audio using the visuals and vocals of FKA Twigs’ “home with you”. Through merging diegetic and non-diegetic sound, I attempted to create a dreamlike atmosphere where reality and the inner world become blurred',
       'Original sound composed in Logic Pro with vocals by FKA Twigs.',
     ],
     left: 175,
@@ -276,7 +276,7 @@ export default function AnimationSoundPage({ onNavigate }: AnimationSoundPagePro
           <p className="mb-0 text-[48px] leading-[normal]">FKA Twigs - home with you Re-dub (2023)</p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="mb-0 font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            Reimagined audio using the visuals and vocals of FKA Twigs’ “home with you”. Through merging diagetic and non-diagetic sound, I attempted to create a dreamlike atmosphere where reality and the inner world become blurred
+            Reimagined audio using the visuals and vocals of FKA Twigs’ “home with you”. Through merging diegetic and non-diegetic sound, I attempted to create a dreamlike atmosphere where reality and the inner world become blurred
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
