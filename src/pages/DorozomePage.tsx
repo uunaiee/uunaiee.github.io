@@ -60,7 +60,7 @@ const RESEARCH_FINDINGS = [
     left: 550,
     top: 1659,
     delayMs: 1900,
-    text: 'The mud used for dyeing is PH neutral and exceptionally fine. This allows the fibers to easily absorb iron from the soil without damage.',
+    text: 'The mud used for dyeing is pH neutral and exceptionally fine. This allows the fibers to easily absorb iron from the soil without damage.',
   },
   {
     id: '214:415',
