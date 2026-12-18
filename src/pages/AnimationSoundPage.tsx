@@ -71,10 +71,10 @@ const VIDEO_ITEMS: VideoEmbedItem[] = [
   },
   {
     id: '715:1496',
-    title: 'Heiki Monogatari Re-dub (2023)',
+    title: 'Heike Monogatari Re-dub (2023)',
     embedUrl: 'https://www.youtube.com/embed/IDw8zgnhbXw',
     paragraphs: [
-      'Reimagined audio using a clip from Naoko Yamada’s Heiki Monogatari.',
+      'Reimagined audio using a clip from Naoko Yamada’s Heike Monogatari.',
       'Original sound composed in Logic Pro.',
     ],
     left: 175,
@@ -257,10 +257,10 @@ export default function AnimationSoundPage({ onNavigate }: AnimationSoundPagePro
           data-node-id="715:1637"
           style={{ fontVariationSettings: '"ROND" 0' }}
         >
-          <p className="mb-0 text-[48px] leading-[normal]">Heiki Monogatari Re-dub (2023)</p>
+          <p className="mb-0 text-[48px] leading-[normal]">Heike Monogatari Re-dub (2023)</p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="mb-0 font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            Reimagined audio using a clip from Naoko Yamada’s Heiki Monogatari.
+            Reimagined audio using a clip from Naoko Yamada’s Heike Monogatari.
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
