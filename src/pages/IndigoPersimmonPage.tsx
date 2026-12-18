@@ -405,7 +405,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
           </p>
           <p className="mb-0 leading-[normal]">&#8203;</p>
           <p className="leading-[normal]">
-            I started a 1 liter sukumo vat in July 2026 as a proof of concept for larger future vats
+            I started a 1 liter sukumo vat in July 2026 as a proof of concept for larger future vats.
           </p>
         </div>
 
