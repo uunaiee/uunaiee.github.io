@@ -88,7 +88,7 @@ export default function PrintmakingPage({ onNavigate }: PrintmakingPageProps) {
             >
               modular
             </button>
-            {' designs, however I opted to reproduce them traditionally as a way to make the digital into something more handcrafted.'}
+            {' designs; however, I opted to reproduce them traditionally as a way to make the digital into something more handcrafted.'}
           </p>
           <p>From the top left to bottom right: System bug, Pixeagull, Megabite, Lag</p>
         </div>
