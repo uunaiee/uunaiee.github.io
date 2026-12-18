@@ -172,7 +172,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
             Persimmon
           </h2>
           <p className="mt-[8px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[normal] text-[#703d1b]">
-            07.19.2026 – present
+            07.19.2025 – present
           </p>
 
           <div className="mt-[16px] space-y-[12px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-[#703d1b]">
@@ -533,7 +533,7 @@ export default function IndigoPersimmonPage({ onNavigate }: IndigoPersimmonPageP
           className="absolute left-[34px] top-[1641px] h-[49px] w-[469px] [word-break:break-word] font-['Helvetica:Regular'] text-[20px] not-italic leading-[normal] text-[#703d1b]"
           data-node-id="41:157"
         >
-          07.19.2026 – present
+          07.19.2025 – present
         </p>
 
         <p
