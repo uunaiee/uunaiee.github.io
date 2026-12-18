@@ -95,7 +95,7 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
             </h3>
             <div className="mt-[8px] space-y-[6px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
               <p>One-of-one custom fitted piece.</p>
-              <p>Cotton with hand spun/knit/dyed cashmere shoulder straps.</p>
+              <p>Cotton with handspun/knit/dyed cashmere shoulder straps.</p>
             </div>
           </div>
         </article>
@@ -116,7 +116,7 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
               Bitter Blossom (2023)
             </h3>
             <p className="mt-[8px] font-['Helvetica:Regular'] text-[15px] not-italic leading-[1.45] text-black">
-              A wearable soft sculpture made from uncarded wool, pen, twigs, and found second hand garments/fabrics.
+              A wearable soft sculpture made from uncarded wool, pen, twigs, and found secondhand garments/fabrics.
             </p>
           </div>
         </article>
@@ -353,7 +353,7 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
           </p>
           <p className="mb-0 text-[20px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            Cotton with hand spun/knit/dyed cashmere shoulder straps.
+            Cotton with handspun/knit/dyed cashmere shoulder straps.
           </p>
         </div>
 
@@ -374,7 +374,7 @@ export default function MiscWorkPage({ onNavigate }: MiscWorkPageProps) {
           <p className="mb-0 text-[48px] leading-[normal]">Bitter Blossom (2023)</p>
           <p className="mb-0 text-[48px] leading-[normal]">&#8203;</p>
           <p className="font-['Helvetica:Regular'] text-[20px] font-normal not-italic leading-[normal]">
-            A wearable soft sculpture made from uncarded wool, pen, twigs, and found second hand garments/fabrics.
+            A wearable soft sculpture made from uncarded wool, pen, twigs, and found secondhand garments/fabrics.
           </p>
         </div>
 
